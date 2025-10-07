@@ -1,4 +1,4 @@
-/* World class for modeling the entire in-game world
+/* World class for modeling the entire in-game world TEST
  */
 
 class World {
