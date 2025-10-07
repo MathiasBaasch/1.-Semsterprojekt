@@ -1,4 +1,4 @@
-/* Command registry
+/* Command registry test4
  */
 
 class Registry {
