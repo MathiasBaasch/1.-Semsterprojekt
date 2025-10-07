@@ -1,4 +1,4 @@
-/* Space class for modeling spaces (rooms, caves, ...)
+/* Space class for modeling spaces (rooms, caves, ...) TEST3
  */
 
 class Space : Node {
