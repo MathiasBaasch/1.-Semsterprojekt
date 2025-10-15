@@ -6,8 +6,9 @@ class Game {
   static Context  context  = new Context(world.GetEntry());
   static ICommand fallback = new CommandUnknown();
   static Registry registry = new Registry(context, fallback);
-  
-  private static void InitRegistry () {
+
+  private static void InitRegistry()
+  {
     ICommand cmdExit = new CommandExit();
     registry.Register("exit", cmdExit);
     registry.Register("quit", cmdExit);
@@ -15,6 +16,41 @@ class Game {
     registry.Register("go", new CommandGo());
     registry.Register("help", new CommandHelp(registry));
   }
+  
+    /// <summary>
+  /// Separat titel screen with icons and a information. 
+  /// </summary>
+  private static void Showtitelscreen()
+  {
+    Console.Clear();
+    Console.ForegroundColor = ConsoleColor.DarkCyan;
+    Console.WriteLine(@"
+    ╔══════════════════════════════════════════════════════════╗
+    ║                                                          ║
+    ║              🏰 WORLD OF ZUUL 🏰                        ║
+    ║                                                          ║
+    ║              A Text-Based learing game                   ║
+    ║                                                          ║
+    ╚══════════════════════════════════════════════════════════╝
+    ");
+
+    Console.ForegroundColor = ConsoleColor.Green;
+    Console.WriteLine(@"  🗡️  ⚔️  🛡️  ⚔️  🗡️ 
+    ");
+
+    /// Welcome introduction to player 
+    Console.ForegroundColor = ConsoleColor.Blue;
+    /// Here we can implementation of sturcture of learing game.
+    Console.WriteLine(@"Welcome brave adventure!");
+    Console.WriteLine(@"Commands information");
+
+    Console.ForegroundColor = ConsoleColor.Green;
+    Console.WriteLine("Press Enter to start the game");
+    Console.ReadLine();
+    Console.Clear();
+    
+  }
+
   
   static void Main (string[] args) {
     Console.WriteLine("Welcome to the World of Zuul!");
