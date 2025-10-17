@@ -53,6 +53,8 @@ class Game {
 
   
   static void Main (string[] args) {
+    /// Linked to Showtitelscreen.
+    Showtitelscreen();
     Console.WriteLine("Welcome to the World of Zuul!");
     
     InitRegistry();
