@@ -1,4 +1,4 @@
-/* Command registry test4
+/* Command registry test af git
  */
 
 class Registry {
