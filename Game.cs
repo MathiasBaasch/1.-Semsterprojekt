@@ -35,8 +35,7 @@ class Game {
     ");
 
     Console.ForegroundColor = ConsoleColor.Green;
-    Console.WriteLine(@"  🗡️  ⚔️  🛡️  ⚔️  🗡️ 
-    ");
+    Console.WriteLine(@" icons   ");
 
     /// Welcome introduction to player 
     Console.ForegroundColor = ConsoleColor.Blue;
