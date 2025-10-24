@@ -1,7 +1,5 @@
-namespace semesterprojekt1
+// Tester
+class Questions
 {
-    public class Questions
-    {
-        
-    }
+
 }
