@@ -1,11 +1,11 @@
-/* Node class for modeling graphs
+/* Paths class for modeling graphs
  */
 
-class Node {
+class Path {
   protected string name;
-  protected Dictionary<string, Node> edges = new Dictionary<string, Node>();
+  protected Dictionary<string, Path> edges = new Dictionary<string, Path>();
   
-  public Node (string name) {
+  public Path (string name) {
     this.name = name;
   }
   
@@ -13,11 +13,11 @@ class Node {
     return name;
   }
   
-  public void AddEdge (string name, Node node) {
-    edges.Add(name, node);
+  public void AddEdge (string name, Path path) {
+    edges.Add(name, path);
   }
   
-  public virtual Node FollowEdge (string direction) {
+  public virtual Path FollowEdge (string direction) {
     return edges[direction];
   }
 }
