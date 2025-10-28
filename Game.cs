@@ -67,5 +67,6 @@ class Game {
       if (line!=null) registry.Dispatch(line);
     }
     Console.WriteLine("Game Over 😥");
+    Console.WriteLine("Dit land endte med en fattigdom på " + Levels.poverty + "% og en sult på " + Levels.hunger + "%");
   }
 }
