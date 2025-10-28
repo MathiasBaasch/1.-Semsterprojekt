@@ -44,7 +44,9 @@ class Game {
     Console.WriteLine(@"Commands information");
 
     Console.ForegroundColor = ConsoleColor.Green;
-    Console.WriteLine("Press Enter to start the game");
+    Console.WriteLine("Please enter your name");
+    Player.playername = Console.ReadLine();
+    Console.WriteLine("Hello " + Player.playername + " Press Enter to start the game");
     Console.ReadLine();
     Console.Clear();
     
