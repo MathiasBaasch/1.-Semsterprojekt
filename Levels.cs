@@ -7,19 +7,21 @@ class Levels
     public int multiplier = 10;
 
 
-    public int IncreaseHunger(int point)
+    public void IncreaseHunger(int point)
     {
         hunger += point * multiplier;
+      
     }
-    public int DecreaseHunger(int point)
+    public void DecreaseHunger(int point)
     {
         hunger -= point * multiplier;
+        
     }
-    public int IncreasePoverty(int point)
+    public void IncreasePoverty(int point)
     {
         poverty += point * multiplier;
     }
-    public int DecreasePoverty(int point)
+    public void DecreasePoverty(int point)
     {
         poverty -= point * multiplier;
     }
