@@ -2,8 +2,9 @@
 class Levels
 {
 
-    public int hunger = 50;
-    public int poverty = 50;
+  public static int hunger = 50;
+    public static int poverty = 50;
+
     //Fattigdomds parameter
 //Sult parameter
 }
