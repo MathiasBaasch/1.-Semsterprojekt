@@ -5,8 +5,8 @@ class Context {
   Space current;
   bool done = false;
   
-  public Context (Space node) {
-    current = node;
+  public Context (Space path) {
+    current = path;
   }
   
   public Space GetCurrent() {
