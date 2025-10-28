@@ -7,7 +7,7 @@ class Space : Path {
   }
   
   public void Welcome () {
-    Console.WriteLine("You are now at " + name);
+    Console.WriteLine( Player.playername + ", you are now at " + name);
     // Metode til at kalde et spørgsmål
     Console.WriteLine("Sulten er nu på " + Levels.hunger + "% og fattigdommen er nu på " + Levels.poverty + "%");
     HashSet<string> exits = edges.Keys.ToHashSet();
