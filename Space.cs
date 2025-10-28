@@ -1,7 +1,7 @@
-/* Space class for modeling spaces (rooms, caves, ...) TEST3
+/* Space class for modeling spaces (rooms, caves, ...)
  */
 
-class Space : Node {
+class Space : Path {
   public Space (String name) : base(name)
   {
   }
