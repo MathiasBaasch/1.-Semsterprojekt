@@ -7,8 +7,6 @@ class Game {
   static ICommand fallback = new CommandUnknown();
   static Registry registry = new Registry(context, fallback);
 
-
-
   private static void InitRegistry()
   {
     ICommand cmdExit = new CommandExit();
@@ -37,8 +35,7 @@ class Game {
     ");
 
     Console.ForegroundColor = ConsoleColor.Green;
-    Console.WriteLine(@"  🗡️  ⚔️  🛡️  ⚔️  🗡️ 
-    ");
+    Console.WriteLine(@" icons   ");
 
     /// Welcome introduction to player 
     Console.ForegroundColor = ConsoleColor.Blue;
@@ -52,8 +49,10 @@ class Game {
     Console.Clear();
     
   }
+
   
   static void Main (string[] args) {
+    /// Linked to Showtitelscreen.
     Showtitelscreen();
     Console.WriteLine("Welcome to the World of Zuul!");
     
