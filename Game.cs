@@ -46,7 +46,7 @@ class Game {
     Console.ForegroundColor = ConsoleColor.Green;
     Console.WriteLine("Please enter your name");
     Player.playername = Console.ReadLine();
-    Console.WriteLine("Hello " + Player.playername + " Press Enter to start the game");
+    Console.WriteLine("Hello " + Player.playername + ", Press Enter to start the game");
     Console.ReadLine();
     Console.Clear();
     
@@ -67,5 +67,6 @@ class Game {
       if (line!=null) registry.Dispatch(line);
     }
     Console.WriteLine("Game Over 😥");
+    Console.WriteLine("Dit land endte med en fattigdom på " + Levels.poverty + "% og en sult på " + Levels.hunger + "%");
   }
 }
