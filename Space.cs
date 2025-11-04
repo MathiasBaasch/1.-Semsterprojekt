@@ -1,6 +1,8 @@
 /* Space class for modeling spaces (rooms, caves, ...)
  */
 
+ ///test 
+
 class Space : Path {
 
   private readonly List<Questions> _questions = new();
