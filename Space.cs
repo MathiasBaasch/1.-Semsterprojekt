@@ -2,6 +2,9 @@
  */
 
 class Space : Path {
+
+  private readonly List<Questions> _questions = new();
+  private bool _asked = false;
   public Space (String name) : base(name)
   {
   }
@@ -12,15 +15,72 @@ class Space : Path {
     Console.WriteLine("Sulten er nu på " + Levels.hunger + "% og fattigdommen er nu på " + Levels.poverty + "%");
     HashSet<string> exits = edges.Keys.ToHashSet();
     Console.WriteLine("Current exits are:");
-    foreach (String exit in exits) {
-      Console.WriteLine(" - "+exit);
+    foreach (String exit in exits)
+    {
+      Console.WriteLine(" - " + exit);
     }
+    AskQuestionsIfAny();
   }
   
   public void Goodbye () {
   }
-  
-  public override Space FollowEdge (string direction) {
-    return (Space) (base.FollowEdge(direction));
+
+  public override Space FollowEdge(string direction)
+  {
+    return (Space)(base.FollowEdge(direction));
   }
+
+  public void AddQuestion(Questions q) => _questions.Add(q);
+
+  private void AskQuestionsIfAny()
+  {
+    if (_asked || _questions.Count == 0) return;
+    RunQuestions();
+    _asked = true;
+  }
+
+  private void RunQuestions()
+  {
+    var ordered = _questions.OrderBy(q => q.Order).ToList();
+    var levels = new Levels();
+    for (int i = 0; i < ordered.Count; i++)
+     {
+      var q = ordered[i];
+      Console.WriteLine();
+      Console.WriteLine($"Spørgsmål {i + 1}/{ordered.Count}: {q.Text}");
+      for (int j = 0; j < q.Answers.Length; j++)
+      {
+        Console.WriteLine($" {j + 1}. {q.Answers[j]}");
+      }
+
+      int choice = ReadChoice(1, q.Answers.Length);
+      bool correct = q.CheckAnswers(choice - 1);
+      if (correct)
+      {
+        Console.WriteLine("Korrekt svar!");
+        levels.DecreaseHunger(1);
+        levels.DecreasePoverty(1);
+      }
+      else
+      {
+        Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
+        levels.IncreaseHunger(1);
+        levels.IncreasePoverty(1);
+      }
+      Console.WriteLine("$Sulten: {Levels.hunger]% Fattigdom: {Levels.poverty}%");
+
+    }
+  }
+  
+  private int ReadChoice (int min, int max)
+    {
+        while (true)
+        {
+      Console.Write($"Vælg {min}--{max}:");
+      var input = Console.ReadLine();
+      if (int.TryParse(input, out int n) &&  n >= min && n <= max) return n;
+      Console.WriteLine("Ugyldigt valg, prøv igen.");
+        }
+    }
+  
 }
