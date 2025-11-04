@@ -4,7 +4,7 @@
 class CommandExit : BaseCommand, ICommand {
   public void Execute(Context context, string command, string[] parameters)
   {
-        Console.WriteLine("Programmet afsluttes...");
+        Console.WriteLine("Spillet afsluttes...");
         Environment.Exit(0);
     }
 
