@@ -11,11 +11,15 @@ class Space : Path {
   {
   }
   
-  public void Welcome () {
+  public void Welcome () 
+  {
+    
     Console.WriteLine( "\n" + Player.playername + ", du er nu ved " + name);
     // Metode til at kalde et spørgsmål
     Console.WriteLine("Sulten er nu på " + Levels.hunger + "% og fattigdommen er nu på " + Levels.poverty + "%");
     HashSet<string> exits = edges.Keys.ToHashSet();
+    
+    
 
     Console.ForegroundColor = ConsoleColor.DarkCyan;
     Console.WriteLine("Mulige veje:");
@@ -25,6 +29,12 @@ class Space : Path {
     }
         Console.ForegroundColor = ConsoleColor.Green;
         AskQuestionsIfAny();
+
+    if (Levels.hunger > 99)
+    {
+        Console.WriteLine("du har tabt");
+        Environment.Exit(0);
+    }
   }
   
   public void Goodbye () {
