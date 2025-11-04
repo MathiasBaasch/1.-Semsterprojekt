@@ -28,7 +28,12 @@ class World {
     kitchen.AddEdge("door", desert);
     desert.AddEdge("door", vurdering);
 
-    
+
+    /// Spørgsmål simulation 
+    entry.AddQuestion(new Questions(1, "Spørgsmål 1 tekst", new[] { "Svar 1", "Svar 2", "Svar 3" }, 1, Kontinget.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
+    entry.AddQuestion(new Questions(1, "Spørgsmål 2 tekst", new[] { "Svar 1", "Svar 2", "Svar 3" }, 2, Kontinget.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
+    corridor.AddQuestion(new Questions(1, "Spørgsmål 1 tekst", new[] { "Svar 1", "Svar 2", "Svar 3" }, 1, Kontinget.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
+
     this.entry = entry;
   }
   
