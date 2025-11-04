@@ -25,28 +25,29 @@ class Game {
     Console.Clear();
     Console.ForegroundColor = ConsoleColor.DarkCyan;
     Console.WriteLine(@"
-    ╔══════════════════════════════════════════════════════════╗
-    ║                                                          ║
-    ║              🏰 WORLD OF ZUUL 🏰                        ║
-    ║                                                          ║
-    ║              A Text-Based learing game                   ║
-    ║                                                          ║
-    ╚══════════════════════════════════════════════════════════╝
+    ==========================================
+                   VELKOMMEN TIL 
+        læringsspillet om sult fattigdom
+    ==========================================
+
+    Du er netop ankommet til en lille landsby hvor ressourcerne er få. 
+    Der er ikke meget mad og mange kæmper hver dag for at overleve.
+    De lokale udnævner dig som deres leder, og det er nu dit ansvar at redde landsbyen.
+    Træf dine beslutninger varsomt. Når ressourcerne er få, er det alt afgørende at du træffer den rigtige beslutning. 
+
+    Dit mål er at bekæmpe fattigdom og sult ved at træffe de rigtige beslutninger.
     ");
 
     Console.ForegroundColor = ConsoleColor.Green;
-    Console.WriteLine(@" icons   ");
 
     /// Welcome introduction to player 
     Console.ForegroundColor = ConsoleColor.Blue;
     /// Here we can implementation of sturcture of learing game.
-    Console.WriteLine(@"Welcome brave adventure!");
-    Console.WriteLine(@"Commands information");
 
     Console.ForegroundColor = ConsoleColor.Green;
-    Console.WriteLine("Please enter your name");
+    Console.WriteLine("Skriv dit navn:");
     Player.playername = Console.ReadLine();
-    Console.WriteLine("Hello " + Player.playername + ", Press Enter to start the game");
+    Console.WriteLine("Goddag " + Player.playername + ", Tryk [Enter] for at begynde");
     Console.ReadLine();
     Console.Clear();
     
@@ -56,7 +57,6 @@ class Game {
   static void Main (string[] args) {
     /// Linked to Showtitelscreen.
     Showtitelscreen();
-    Console.WriteLine("Welcome to the World of Zuul!");
     
     InitRegistry();
     context.GetCurrent().Welcome();
