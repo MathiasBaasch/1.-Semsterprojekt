@@ -24,20 +24,33 @@ class Game {
   {
     Console.Clear();
     Console.ForegroundColor = ConsoleColor.DarkCyan;
-    Console.WriteLine(@"
+        Console.WriteLine(@"
     ==========================================
                    VELKOMMEN TIL 
         læringsspillet om sult fattigdom
     ==========================================
-
-    Du er netop ankommet til en lille landsby hvor ressourcerne er få. 
-    Der er ikke meget mad og mange kæmper hver dag for at overleve.
-    De lokale udnævner dig som deres leder, og det er nu dit ansvar at redde landsbyen.
-    Træf dine beslutninger varsomt. Når ressourcerne er få, er det alt afgørende at du træffer den rigtige beslutning. 
-
-    Dit mål er at bekæmpe fattigdom og sult ved at træffe de rigtige beslutninger.
     ");
 
+        string inputKontinent;
+        
+    while (true)
+    {
+        Console.WriteLine("Vælg et kontinent:" + "\n" + "- Afrika" + "\n" + "- Asien");
+        inputKontinent = Console.ReadLine().Trim().ToLower();
+        if (inputKontinent == "afrika" || inputKontinent == "asien")
+        {
+              break;
+        }
+        else
+        {
+                Console.WriteLine("Du skal Vælge mellem Afrika eller Asien");
+        }
+
+    }
+    string valgtKontinent = char.ToUpper(inputKontinent[0]) + inputKontinent.Substring(1);
+
+    Console.WriteLine("\n" + "Du er netop ankommet til en lille landsby i " + valgtKontinent + " hvor ressourcerne er få. \r\n    Der er ikke meget mad og mange kæmper hver dag for at overleve.\r\n    De lokale udnævner dig som deres leder, og det er nu dit ansvar at redde landsbyen.\r\n    Træf dine beslutninger varsomt. Når ressourcerne er få, er det alt afgørende at du træffer den rigtige beslutning. \r\n\r\n    Dit mål er at bekæmpe fattigdom og sult ved at træffe de rigtige beslutninger.");
+  
     Console.ForegroundColor = ConsoleColor.Green;
 
     /// Welcome introduction to player 
