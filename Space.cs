@@ -12,13 +12,13 @@ class Space : Path {
   }
   
   public void Welcome () {
-    Console.WriteLine( "\n" + Player.playername + ", you are now at " + name);
+    Console.WriteLine( "\n" + Player.playername + ", du er nu ved " + name);
     // Metode til at kalde et spørgsmål
     Console.WriteLine("Sulten er nu på " + Levels.hunger + "% og fattigdommen er nu på " + Levels.poverty + "%");
     HashSet<string> exits = edges.Keys.ToHashSet();
 
     Console.ForegroundColor = ConsoleColor.DarkCyan;
-    Console.WriteLine("Current exits are:");
+    Console.WriteLine("Mulige veje:");
     foreach (String exit in exits)
     {
       Console.WriteLine(" - " + exit);

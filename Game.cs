@@ -36,7 +36,7 @@ class Game {
     while (true)
     {
         Console.WriteLine("Vælg et kontinent:" + "\n" + "- Afrika" + "\n" + "- Asien");
-        inputKontinent = Console.ReadLine().Trim().ToLower();
+        inputKontinent = Console.ReadLine().Trim().ToLower(); //Trim sletter mellemrum, toLower ændre alle karakterer til småt
         if (inputKontinent == "afrika" || inputKontinent == "asien")
         {
               break;

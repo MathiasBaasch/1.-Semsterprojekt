@@ -4,8 +4,9 @@
 class CommandExit : BaseCommand, ICommand {
   public void Execute(Context context, string command, string[] parameters)
   {
-    context.MakeDone();
-  }
+        Console.WriteLine("Programmet afsluttes...");
+        Environment.Exit(0);
+    }
 
   public CommandExit () {
     description = "Stop and exit the game";
