@@ -58,16 +58,16 @@ class Space : Path {
       if (correct)
       {
         Console.WriteLine("Korrekt svar!");
-        levels.DecreaseHunger(1);
-        levels.DecreasePoverty(1);
+        Levels.DecreaseHunger(1);
+        Levels.DecreasePoverty(1);
       }
       else
       {
         Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
-        levels.IncreaseHunger(1);
-        levels.IncreasePoverty(1);
+        Levels.IncreaseHunger(1);
+        Levels.IncreasePoverty(1);
       }
-      Console.WriteLine("$Sulten: {Levels.hunger]% Fattigdom: {Levels.poverty}%");
+      Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty +"%");
 
     }
   }
