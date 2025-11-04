@@ -7,4 +7,11 @@ class Questions
     //GUards eller exceptions hvis brugern laver forkert input
     // funktionalitet til at evaluere spørgsmålet
     //funktionalitet til at ændre sult og fattigdom
+
+    
+
+
+
+
+
 }
