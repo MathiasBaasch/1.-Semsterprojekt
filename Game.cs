@@ -47,7 +47,7 @@ class Game {
         }
 
     }
-    string valgtKontinent = char.ToUpper(inputKontinent[0]) + inputKontinent.Substring(1);
+    string valgtKontinent = char.ToUpper(inputKontinent[0]) + inputKontinent.Substring(1); //ændre første bogstav til stort
 
     Console.WriteLine("\nDu er netop ankommet til en lille landsby i " + valgtKontinent + " hvor ressourcerne er få. \r\n    Der er ikke meget mad og mange kæmper hver dag for at overleve.\r\n    De lokale udnævner dig som deres leder, og det er nu dit ansvar at redde landsbyen.\r\n    Træf dine beslutninger varsomt. Når ressourcerne er få, er det alt afgørende at du træffer den rigtige beslutning. \r\n\r\n    Dit mål er at bekæmpe fattigdom og sult ved at træffe de rigtige beslutninger.");
   
@@ -60,7 +60,7 @@ class Game {
     Console.ForegroundColor = ConsoleColor.Green;
     Console.WriteLine("Skriv dit navn:");
     Player.playername = Console.ReadLine();
-    Console.WriteLine("Goddag " + Player.playername + "\nFor at bevæge dig rundt i landsbyen skal du skrive \"go\" efterfulgt af det sted du gerne vil hen." + "\nFor eksempel: \"go door\" "+ "\nTryk [Enter] for at begynde");
+    Console.WriteLine("Goddag " + Player.playername + "\nFor at bevæge dig rundt i landsbyen skal du skrive \"go\" efterfulgt af det sted du gerne vil hen." + "\nFor eksempel: \"go door\" "+ "\nFor at afslutte spillet kan du skrive \"exit\"" + "\nTryk [Enter] for at begynde");
     
     Console.ReadLine();
     Console.Clear();
