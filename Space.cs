@@ -95,7 +95,7 @@ class Space : Path {
         if (Levels.poverty >= 80)
           Console.WriteLine("Landet er ved at kollapse af fattigdom!");
         else if (Levels.poverty <= 20)
-          Console.WriteLine("Landet har det godt!")
+          Console.WriteLine("Landet har det godt!");
       }
       else
       {
@@ -104,7 +104,7 @@ class Space : Path {
         Levels.IncreasePoverty(1);
 
         Console.ForegroundColor = ConsoleColor.Red;
-        Console.Writeline(fattigdom og sult er steget!!!);
+        Console.WriteLine("fattigdom og sult er steget!!!");
         Console.ResetColor();
 
         if (Levels.hunger >= 80)
@@ -115,7 +115,7 @@ class Space : Path {
         if (Levels.poverty >= 80)
           Console.WriteLine("Landet er ved at kollapse af fattigdom!");
         else if (Levels.poverty <= 20)
-          Console.WriteLine("Landet har det godt!")
+          Console.WriteLine("Landet har det godt!");
       }
       Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty +"%");
 
