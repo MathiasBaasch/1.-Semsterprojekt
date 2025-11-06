@@ -32,7 +32,7 @@ class Space : Path {
 
     if (Levels.hunger > 99)
     {
-        Console.WriteLine("du har tabt");
+        Console.WriteLine("Fattigdommen er så høj at ingen har råd til mad, alle sulter og ender i landsbyen ender med at dø. Du har tabte!");
         Environment.Exit(0);
     }
   }
