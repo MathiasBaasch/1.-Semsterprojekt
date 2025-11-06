@@ -75,12 +75,47 @@ class Space : Path {
         Console.WriteLine("Korrekt svar!");
         Levels.DecreaseHunger(1);
         Levels.DecreasePoverty(1);
+
+        Console.ForegroundColor = ConsoleColor.Green;
+        Console.WriteLine("fattigdom og sult er faldet!!!");
+        Console.ResetColor();
+
+        if (Levels.hunger < 10 && Levels.poverty <10)
+        {
+          Console.WriteLine("Du har reddet landet! Du vandt");
+          Environment.Exit(0);
+        }
+
+
+        if (Levels.hunger >= 80)
+          Console.WriteLine("Dit folk er sultne! Find mad snart!");
+        else if (Levels.hunger <= 20)
+          Console.WriteLine("Dit folk er mæt og sunde!");
+
+        if (Levels.poverty >= 80)
+          Console.WriteLine("Landet er ved at kollapse af fattigdom!");
+        else if (Levels.poverty <= 20)
+          Console.WriteLine("Landet har det godt!")
       }
       else
       {
         Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
         Levels.IncreaseHunger(1);
         Levels.IncreasePoverty(1);
+
+        Console.ForegroundColor = ConsoleColor.Red;
+        Console.Writeline(fattigdom og sult er steget!!!);
+        Console.ResetColor();
+
+        if (Levels.hunger >= 80)
+          Console.WriteLine("Dit folk er sultne! Find mad snart!");
+        else if (Levels.hunger <= 20)
+          Console.WriteLine("Dit folk er mæt og sunde!");
+
+        if (Levels.poverty >= 80)
+          Console.WriteLine("Landet er ved at kollapse af fattigdom!");
+        else if (Levels.poverty <= 20)
+          Console.WriteLine("Landet har det godt!")
       }
       Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty +"%");
 
