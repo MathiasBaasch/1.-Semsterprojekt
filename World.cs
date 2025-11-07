@@ -30,7 +30,7 @@ class World {
 
 
     /// Spørgsmål simulation 
-    entry.AddQuestion(new Questions(1, "Omkring 700 millioner mennesker lever stadig under ekstrem fattigdom, hvor de lever for under 2.15 dollars om dagen. \nHvad er ekstrem fattigdom", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen."},  0, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
+    entry.AddQuestion(new Questions(1, "Omkring 700 millioner mennesker lever stadig under ekstrem fattigdom, \nhvor de lever for under 2.15 dollars om dagen. \nHvad er ekstrem fattigdom?", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen."},  0, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
     entry.AddQuestion(new Questions(1, "FN’s Verdensmål 1 handler om at afskaffe al fattigdom inden 2030. \nHvad er en vigtig måde at mindske fattigdom på?", new[] { "Give bedre adgang til uddannelse", "Skære ned på hjælpen til de fattigste"}, 0, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
     corridor.AddQuestion(new Questions(1, "Over 800 millioner mennesker verden over går sultne i seng hver dag. \nHvad er den største grund til, at mange stadig sulter?", new[] { "Hvad er den største grund til, at mange stadig sulter?", "Mad fordelingen er meget ulige, nogle har for meget, andre har for lidt."}, 1, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
     cave.AddQuestion(new Questions(1, "Mange familier bruger over halvdelen af deres indkomst på mad. \nHvad sker der, hvis madpriserne stiger kraftigt?", new [] { "Fattige familier får råd til flere ting", "De får endnu sværere ved at købe mad"}, 1, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));

@@ -118,6 +118,7 @@ class Space : Path {
         else if (Levels.poverty <= 20)
           Console.WriteLine("Landet har det godt!");
       }
+      Console.ForegroundColor = ConsoleColor.White;
       Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty +"%");
 
     }
