@@ -30,7 +30,7 @@ class World {
 
 
     /// Spørgsmål simulation 
-    entry.AddQuestion(new Questions(1, "Test 1 tekst", new[] { "Svar 1", "Svar 2", "Svar 3" }, 1, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
+    entry.AddQuestion(new Questions(1, "Omkring 700 millioner mennesker lever stadig under ekstrem fattigdom, hvor de lever for under 2.15 dollars om dagen. \nHvad er ekstrem fattigdom", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen."},  0, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
     entry.AddQuestion(new Questions(1, "Spørgsmål 2 tekst", new[] { "Svar 1", "Svar 2", "Svar 3" }, 2, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
     corridor.AddQuestion(new Questions(1, "Spørgsmål 1 tekst", new[] { "Svar 1", "Svar 2", "Svar 3" }, 1, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
     cave.AddQuestion(new Questions(1, "Spørgsmål 1 tekst", new [] { "Svar 1", "Svar 2", "Svar 3" }, 1, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
