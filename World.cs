@@ -1,7 +1,6 @@
 /* World class for modeling the entire in-game world TEST 3
  */
 
-//Test
 
 class World
 {
