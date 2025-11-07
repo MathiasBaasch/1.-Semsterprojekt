@@ -18,7 +18,7 @@ class Game {
   }
   
     /// <summary>
-  /// Separat titel screen with icons and a information. 
+  /// Separat titel screen til velkomst af til spilet.   
   /// </summary>
   private static void Showtitelscreen()
   {
