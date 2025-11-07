@@ -19,15 +19,15 @@ class Path {
   
   public virtual Path FollowEdge (string direction) 
   {
-    //TryGetValue returnerer true hvis nøglen findes og sætter nextPath til den nuværende værdi
+    //TryGetValue returnerer true hvis nï¿½glen findes og sï¿½tter nextPath til den nuvï¿½rende vï¿½rdi
     if (edges.TryGetValue(direction, out Path nextPath))
     {
         return nextPath;
     }
     else
         {
-            //retningen findes ikke, så brugeren for besked og returner den nuværende værdi så spilleren ikke kan komme videre  
-            Console.WriteLine("Ivalid path, try again");
+            //retningen findes ikke, sï¿½ brugeren for besked og returner den nuvï¿½rende vï¿½rdi sï¿½ spilleren ikke kan komme videre  
+            Console.WriteLine("Jeg forstÃ¥r ikke hvad du mener, skriv go (sted) f.eks: go door");
                 return this;
         }
   }
