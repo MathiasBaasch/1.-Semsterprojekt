@@ -14,7 +14,6 @@ class Player
         return kontinentvalg;
     }
 
-
-
+    
 
 }
