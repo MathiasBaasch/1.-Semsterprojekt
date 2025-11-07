@@ -58,9 +58,9 @@ class Game {
     /// Here we can implementation of sturcture of learing game.
 
     Console.ForegroundColor = ConsoleColor.Green;
-    Console.WriteLine("Skriv dit navn:");
+    Console.Write("\nSkriv dit navn: ");
     Player.playername = Console.ReadLine();
-    Console.WriteLine("Goddag " + Player.playername + "\nFor at bevæge dig rundt i landsbyen skal du skrive \"go\" efterfulgt af det sted du gerne vil hen." + "\nFor eksempel: \"go door\" "+ "\nFor at afslutte spillet kan du skrive \"exit\"" + "\nTryk [Enter] for at begynde");
+    Console.WriteLine("\nGoddag " + Player.playername + "\nFor at bevæge dig rundt i landsbyen skal du skrive \"go\" efterfulgt af det sted du gerne vil hen." + "\nFor eksempel: \"go door\" "+ "\nFor at afslutte spillet kan du skrive \"exit\"" + "\nTryk [Enter] for at begynde");
     
     Console.ReadLine();
     Console.Clear();
