@@ -1,7 +1,6 @@
 /* Space class for modeling spaces (rooms, caves, ...)
  */
 
- ///test 
 
 class Space : Path {
 
