@@ -1,7 +1,6 @@
 /* Space class for modeling spaces (rooms, caves, ...)
  */
 
- ///test 
 
 class Space : Path {
 
@@ -128,7 +127,7 @@ class Space : Path {
     {
         while (true)
         {
-      Console.Write($"Vælg {min}-{max}:");
+      Console.Write($"Vælg mellem svarmulighed {min} - {max}:");
       var input = Console.ReadLine();
       if (int.TryParse(input, out int n) &&  n >= min && n <= max) return n;
       Console.WriteLine("Ugyldigt valg, prøv igen.");
