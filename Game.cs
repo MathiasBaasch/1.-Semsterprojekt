@@ -50,11 +50,7 @@ class Game {
     string valgtKontinent = char.ToUpper(inputKontinent[0]) + inputKontinent.Substring(1); //ændre første bogstav til stort
 
     Console.WriteLine("\nDu er netop ankommet til en lille landsby i " + valgtKontinent + " hvor ressourcerne er få. \r\n    Der er ikke meget mad og mange kæmper hver dag for at overleve.\r\n    De lokale udnævner dig som deres leder, og det er nu dit ansvar at redde landsbyen.\r\n    Træf dine beslutninger varsomt. Når ressourcerne er få, er det alt afgørende at du træffer den rigtige beslutning. \r\n\r\n    Dit mål er at bekæmpe fattigdom og sult ved at træffe de rigtige beslutninger.");
-  
-    Console.ForegroundColor = ConsoleColor.Green;
-
     /// Welcome introduction to player 
-    Console.ForegroundColor = ConsoleColor.Blue;
     /// Here we can implementation of sturcture of learing game.
 
     Console.ForegroundColor = ConsoleColor.Green;
