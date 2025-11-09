@@ -71,12 +71,12 @@ class Game {
     InitRegistry();
     context.GetCurrent().Welcome();
     
-    while (context.IsDone()==false) {
+    while (context.IsDone()==false)
+    {
       Console.Write("> ");
       string? line = Console.ReadLine();
       if (line!=null) registry.Dispatch(line);
     }
-    Console.WriteLine("Game Over 😥");
-    Console.WriteLine("Dit land endte med en fattigdom på " + Levels.poverty + "% og en sult på " + Levels.hunger + "%");
+    Console.WriteLine("\nSpillet er slut...\nDit land endte med en fattigdom på " + Levels.poverty + "% og en sult på " + Levels.hunger + "%");
   }
 }
