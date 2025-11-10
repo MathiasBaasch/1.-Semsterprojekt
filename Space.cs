@@ -12,7 +12,7 @@ class Space : Path {
   
   public void Welcome () 
   {
-    
+    Console.ForegroundColor = ConsoleColor.White;
     Console.WriteLine( "\n" + Player.playername + ", du er nu ved " + name);
     // Metode til at kalde et spørgsmål
     Console.WriteLine("Sulten er nu på " + Levels.hunger + "% og fattigdommen er nu på " + Levels.poverty + "%");
@@ -26,7 +26,7 @@ class Space : Path {
     {
       Console.WriteLine(" - " + exit);
     }
-        Console.ForegroundColor = ConsoleColor.Green;
+        Console.ForegroundColor = ConsoleColor.White;
         AskQuestionsIfAny();
 
     if (Levels.hunger > 99)
@@ -71,11 +71,12 @@ class Space : Path {
       bool correct = q.CheckAnswers(choice - 1);
       if (correct)
       {
+        Console.ForegroundColor = ConsoleColor.Green;
         Console.WriteLine("Korrekt svar!");
         Levels.DecreaseHunger(1);
         Levels.DecreasePoverty(1);
 
-        Console.ForegroundColor = ConsoleColor.Green;
+        Console.ForegroundColor = ConsoleColor.White;
         Console.WriteLine("fattigdom og sult er faldet!!!");
         Console.ResetColor();
 
@@ -98,11 +99,12 @@ class Space : Path {
       }
       else
       {
+        Console.ForegroundColor = ConsoleColor.Red;
         Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
         Levels.IncreaseHunger(1);
         Levels.IncreasePoverty(1);
 
-        Console.ForegroundColor = ConsoleColor.Red;
+        Console.ForegroundColor = ConsoleColor.White;
         Console.WriteLine("fattigdom og sult er steget!!!");
         Console.ResetColor();
 
@@ -116,6 +118,7 @@ class Space : Path {
         else if (Levels.poverty <= 20)
           Console.WriteLine("Landet har det godt!");
       }
+      Console.ForegroundColor = ConsoleColor.White;
       Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty +"%");
 
     }
