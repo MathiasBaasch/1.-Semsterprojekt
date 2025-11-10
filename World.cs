@@ -27,7 +27,7 @@ class World
     outside.AddEdge("door", library);
     library.AddEdge("door", basement);
     basement.AddEdge("door", inside);
-    inside.AddEdge("door", kitchen);
+    inside.AddEdge("door", kitchen);  
     kitchen.AddEdge("door", desert);
     desert.AddEdge("door", vurdering);
 
@@ -53,5 +53,6 @@ class World
   {
     return entry;
   }
+  
 }
 
