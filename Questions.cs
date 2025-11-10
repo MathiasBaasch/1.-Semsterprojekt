@@ -30,7 +30,7 @@ class Questions
         Answers = answers;
         CorrectAnswerIndex = correctAnswerIndex;
         Space = space;
-        Level = Level;
+        Level= Level;
         Context = context;
         
     }
