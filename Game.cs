@@ -67,7 +67,6 @@ class Game {
   static void Main (string[] args) {
     /// Linked to Showtitelscreen.
     Showtitelscreen();
-    
     InitRegistry();
     context.GetCurrent().Welcome();
     
@@ -75,7 +74,7 @@ class Game {
     {
       Console.Write("> ");
       string? line = Console.ReadLine();
-      if (line!=null) registry.Dispatch(line);
+      if (line != null) registry.Dispatch(line);
     }
     Console.WriteLine("\nSpillet er slut...\nDit land endte med en fattigdom på " + Levels.poverty + "% og en sult på " + Levels.hunger + "%");
   }
