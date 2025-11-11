@@ -46,7 +46,7 @@ class Space : Path {
 
   public void AddQuestion(Questions q) => _questions.Add(q);
 
-  private void AskQuestionsIfAny()
+  private void AskQuestionsIfAny() 
   {
     if (_asked || _questions.Count == 0) return;
     RunQuestions();
