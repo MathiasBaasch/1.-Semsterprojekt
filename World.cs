@@ -1,22 +1,25 @@
 /* World class for modeling the entire in-game world TEST 3
  */
 
-class World {
+
+class World
+{
   Space entry;
-  
-  public World () {
-    Space entry    = new Space("Entry");
+
+  public World()
+  {
+    Space entry = new Space("Entry");
     Space corridor = new Space("Corridor");
-    Space cave     = new Space("Cave");
-    Space pit      = new Space("Darkest Pit");
-    Space outside  = new Space("Outside");
-    Space library  = new Space("Library");
+    Space cave = new Space("Cave");
+    Space pit = new Space("Darkest Pit");
+    Space outside = new Space("Outside");
+    Space library = new Space("Library");
     Space basement = new Space("Basement");
-    Space inside   = new Space("Inside");
-    Space kitchen  = new Space("Kitchen");
-    Space desert   = new Space("Desert");
+    Space inside = new Space("Inside");
+    Space kitchen = new Space("Kitchen");
+    Space desert = new Space("Desert");
     Space vurdering = new Space("Vurdering");
-    
+
     entry.AddEdge("door", corridor);
     corridor.AddEdge("door", cave);
     cave.AddEdge("door", pit);
@@ -24,7 +27,7 @@ class World {
     outside.AddEdge("door", library);
     library.AddEdge("door", basement);
     basement.AddEdge("door", inside);
-    inside.AddEdge("door", kitchen);
+    inside.AddEdge("door", kitchen);  
     kitchen.AddEdge("door", desert);
     desert.AddEdge("door", vurdering);
 
@@ -43,11 +46,13 @@ class World {
     desert.AddQuestion(new Questions(1, "Mange fattige familier bor i områder uden adgang til rent drikkevand?", new [] { "Fordi det mindsker sygdomme og tid brugt på at hente vand", "Fordi det gør vand dyrere og sværere at få fat i"}, 1, Kontinent.Afrika, GameLevel.Niveau1, ContextType.Spørgsmål));
 
 
+
     this.entry = entry;
   }
-  
-  public Space GetEntry () {
+  public Space GetEntry()
+  {
     return entry;
   }
+  
 }
 
