@@ -11,13 +11,16 @@ class Space : Path
     {
     }
 
+    int hungerLine = -1;
+    int povertyLine = -1;
+
     public void Welcome()
     {
-        //Console.Clear();
+        Console.Clear();
         Console.ForegroundColor = ConsoleColor.White;
-
-        Console.Write("\nSult: " + Levels.hunger + "%");
         Text.CenterText(Player.playername + ", du er nu ved " + name);
+        Console.Write("\nSult: " + Levels.hunger + "%");
+        
         Text.RightAlignText("Mulige veje:");
         Console.Write("\nfattigdom: " + Levels.poverty + "%");
 
@@ -140,5 +143,4 @@ class Space : Path
             Console.WriteLine("Ugyldigt valg, prøv igen.");
         }
     }
-
 }
