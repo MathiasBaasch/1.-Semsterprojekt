@@ -2,7 +2,8 @@
  */
 
 
-class Space : Path {
+class Space : Path 
+{
 
   private readonly List<Questions> _questions = new();
   private bool _asked = false;
@@ -13,33 +14,17 @@ class Space : Path {
   public void Welcome () 
   {
         Console.Clear();
-        static void CenterText(string  text)
-        {
-            int windowWidth = Console.WindowWidth;
-            int leftPadding = Math.Max(0, (windowWidth - text.Length) / 2);
-            Console.SetCursorPosition(leftPadding, Console.CursorTop);
-            Console.Write(text);
-        }
-
-        static void RightAlignText(string text)
-        {
-            int windowWidth = Console.WindowWidth;
-            int leftPadding = Math.Max(0, windowWidth - text.Length);
-            Console.SetCursorPosition(leftPadding, Console.CursorTop);
-            Console.Write(text);
-        }
-
         Console.ForegroundColor = ConsoleColor.White;
 
         Console.Write("\nSult: " + Levels.hunger + "%");
-        CenterText(Player.playername + ", du er nu ved " + name);
-        RightAlignText("Mulige veje:");
+        Text.CenterText(Player.playername + ", du er nu ved " + name);
+        Text.RightAlignText("Mulige veje:");
         Console.Write("\nfattigdom: " + Levels.poverty + "%");
 
         HashSet<string> exits = edges.Keys.ToHashSet();
         foreach (string exit in exits)
         {
-            RightAlignText(" - " + exit);
+            Text.RightAlignText(" - " + exit);
         }
 
         //fordeler mellem status og spørgsmål
