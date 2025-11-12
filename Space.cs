@@ -12,20 +12,50 @@ class Space : Path {
   
   public void Welcome () 
   {
-    Console.ForegroundColor = ConsoleColor.White;
-    Console.WriteLine( "\n" + Player.playername + ", du er nu ved " + name);
-    // Metode til at kalde et spørgsmål
-    Console.WriteLine("Sulten er nu på " + Levels.hunger + "% og fattigdommen er nu på " + Levels.poverty + "%");
-    HashSet<string> exits = edges.Keys.ToHashSet();
+        Console.Clear();
+        static void CenterText(string  text)
+        {
+            int windowWidth = Console.WindowWidth;
+            int leftPadding = Math.Max(0, (windowWidth - text.Length) / 2);
+            Console.SetCursorPosition(leftPadding, Console.CursorTop);
+            Console.Write(text);
+        }
+
+        static void RightAlignText(string text)
+        {
+            int windowWidth = Console.WindowWidth;
+            int leftPadding = Math.Max(0, windowWidth - text.Length);
+            Console.SetCursorPosition(leftPadding, Console.CursorTop);
+            Console.Write(text);
+        }
+
+        Console.ForegroundColor = ConsoleColor.White;
+
+        Console.Write("\nSult: " + Levels.hunger + "%");
+        CenterText(Player.playername + ", du er nu ved " + name);
+        RightAlignText("Mulige veje:");
+        Console.Write("\nfattigdom: " + Levels.poverty + "%");
+
+        HashSet<string> exits = edges.Keys.ToHashSet();
+        foreach (string exit in exits)
+        {
+            RightAlignText(" - " + exit);
+        }
+        //Console.WriteLine( "\n" + Player.playername + ", du er nu ved " + name);
+        // Metode til at kalde et spørgsmål
+        //Console.WriteLine("Sulten er nu på " + Levels.hunger + "% og fattigdommen er nu på " + Levels.poverty + "%");
+        
     
     
 
-    Console.ForegroundColor = ConsoleColor.DarkCyan;
-    Console.WriteLine("Mulige veje:");
-    foreach (String exit in exits)
-    {
-      Console.WriteLine(" - " + exit);
-    }
+        Console.ForegroundColor = ConsoleColor.DarkCyan;
+        //Console.WriteLine("Mulige veje:");
+
+        //fordeler mellem status og spørgsmål
+        Console.WriteLine("------------------------------------------------------------------------------------------------------------------------");
+
+
+
         Console.ForegroundColor = ConsoleColor.White;
         AskQuestionsIfAny();
 

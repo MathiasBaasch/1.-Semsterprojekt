@@ -66,6 +66,10 @@ class Game {
   
   static void Main (string[] args) {
     /// Linked to Showtitelscreen.
+    Console.SetWindowSize(120, 35);
+    Console.SetBufferSize(120, 35);
+
+    Console.Title = "Spil om sult";
     Showtitelscreen();
     
     InitRegistry();
