@@ -9,12 +9,10 @@ class Levels
     public static void IncreaseHunger(int point)
     {
         hunger += point * multiplier;
-      
     }
     public static void DecreaseHunger(int point)
     {
         hunger -= point * multiplier;
-        
     }
     public static void IncreasePoverty(int point)
     {
