@@ -41,21 +41,10 @@ class Space : Path {
         {
             RightAlignText(" - " + exit);
         }
-        //Console.WriteLine( "\n" + Player.playername + ", du er nu ved " + name);
-        // Metode til at kalde et spørgsmål
-        //Console.WriteLine("Sulten er nu på " + Levels.hunger + "% og fattigdommen er nu på " + Levels.poverty + "%");
-        
-    
-    
-
-        Console.ForegroundColor = ConsoleColor.DarkCyan;
-        //Console.WriteLine("Mulige veje:");
 
         //fordeler mellem status og spørgsmål
+        Console.ForegroundColor = ConsoleColor.DarkCyan;
         Console.WriteLine("------------------------------------------------------------------------------------------------------------------------");
-
-
-
         Console.ForegroundColor = ConsoleColor.White;
         AskQuestionsIfAny();
 
