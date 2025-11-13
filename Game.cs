@@ -64,12 +64,45 @@ class Game
     }
 
 
+
+
     static void Main(string[] args)
     {
-        
-        Console.SetWindowSize(120, 35);
-        Console.SetBufferSize(120, 35);
-        Console.Title = "Spil om sult";
+
+        if (OperatingSystem.IsWindows())
+        {
+            try
+            {
+                Console.SetWindowSize(120, 35);
+                Console.SetBufferSize(120, 35);
+            }
+            catch (PlatformNotSupportedException)
+            {
+                // Ignored: not supported on this platform/terminal
+            }
+            catch (IOException)
+            {
+                // Ignored: terminal may not allow resizing
+            }
+        }
+        try
+        {
+            Console.Title = "Spil om sult";
+        }
+        catch
+        {
+            // Title may not be supported in some terminals
+        }
+
+        /// Nedenstårende kode er de tidligere kode ift terminal vinduet,
+        /// interruptede med compile så har lavet en ny kode overstående, som måske er univerisel. 
+        // Console.SetWindowSize(120, 35);
+        // Console.SetBufferSize(120, 35);
+        // Console.Title = "Spil om sult";
+
+
+
+
 
         /// Linked to Showtitelscreen.
         Showtitelscreen();
