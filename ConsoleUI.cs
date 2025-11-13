@@ -16,6 +16,12 @@ static class ConsoleUI
         return new string (' ', padLeft) + s + new string(' ', padRight);
     }
 
+ 
+    /// <param name="x"></param>
+    /// <param name="y"></param>
+    /// <param name="width"></param>
+    /// <param name="title"></param>
+
     public static void DrawHeaderBox(int x, int y, int width, string title)
     {
         width = Math.Max(12, width);
@@ -28,6 +34,13 @@ static class ConsoleUI
         Console.SetCursorPosition(x, y, 2); Console.Write(bot);
     }
 
+
+/// <param name="x"></param>
+/// <param name="y"></param>
+/// <param name="width"></param>
+/// <param name="percent"></param>
+/// <param name="label"></param>
+/// <param name="color"></param>
     public static void DrawBar(int x, int y, int width, int percent, string label, ConsoleColor color)
     {
         percent = Math.Max(0, Math.Min(100, percent));
