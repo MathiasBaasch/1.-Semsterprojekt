@@ -18,7 +18,7 @@ static class ConsoleUI
 
     public static void DrawHeaderBox(int x, int y, int width, string title)
     {
-        width = Math.Max(12, width);7
+        width = Math.Max(12, width);
         string top = "[" + new string ('-', width -2) + "┐";
         string mid = "[" + Center(title, width -2) + " | ";
         string bot = "[" + new string ('-', width -2) + "┘";
@@ -51,3 +51,25 @@ static class ConsoleUI
         Console.ForegroundColor = prevFg;
 
     }
+    
+    /// <summary>
+    /// The "HUD" that have the param hunger and poverty
+    /// </summary>
+    /// <param name="location"></param>
+    /// <param name="hunger"></param>
+    /// <param name="poverty"></param>
+    /// <returns></returns>
+    public static int DrawHud(string location, int hunger, int poverty)
+    {
+        int width = Console.WindowWidth;
+        DrawHeaderBox(0, 0, width, location);
+        DrawBar(0, 3, width, hunger,  "Sult:",      ConsoleColor.Yellow);
+        DrawBar(0, 4, width, poverty, "Fattigdom:", ConsoleColor.Cyan);
+
+        Console.ForegroundColor = ConsoleColor.DarkCyan;
+        Console.SetCursorPosition(0, 5);
+        Console.Write(new string('─', Math.Max(1, width)));
+        Console.ResetColor();
+        return 6;
+    }
+}
