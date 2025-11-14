@@ -29,7 +29,11 @@ class Space : Path
 
         //fordeler mellem status og spørgsmål
         Console.ForegroundColor = ConsoleColor.DarkCyan;
-        Console.WriteLine("------------------------------------------------------------------------------------------------------------------------");
+        //Console.WriteLine("------------------------------------------------------------------------------------------------------------------------");
+        int width = Console.WindowWidth;
+        string line = new string('-', width);
+        Console.WriteLine(line);
+
         Console.ForegroundColor = ConsoleColor.White;
         AskQuestionsIfAny();
     }
