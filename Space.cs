@@ -11,9 +11,6 @@ class Space : Path
     {
     }
 
-    int hungerLine = -1;
-    int povertyLine = -1;
-
     public void Welcome()
     {
         Console.Clear();
