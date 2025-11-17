@@ -1,21 +1,19 @@
 using System.Diagnostics.Contracts;
 
-public enum Kontinget {Afrika, Asien}
-public enum GameLevel{Niveau1, Niveau2, Niveau3, Niveau4, Niveau5, Niveau6, Niveau7, Niveau8, Niveau9, Niveau10}
+public enum Kontinent { Afrika, Asien }
+public enum GameLevel { Niveau1, Niveau2, Niveau3, Niveau4, Niveau5, Niveau6, Niveau7, Niveau8, Niveau9, Niveau10 }
 public enum ContextType { Viden, Spørgsmål }
 
 
 
 class Questions
 {
-
     public int Order { get; set; }
     public string Text { get; set; }
     public string[] Answers { get; set; }
     public int CorrectAnswerIndex { get; set; }
-    public Kontinget Space { get; set; }
+    public Kontinent Space { get; set; }
     public ContextType Context { get; set; }
-    
 
     /// <summary>
     /// Implatation of parameter.
@@ -23,16 +21,14 @@ class Questions
     /// <param name="text"></param>
     /// <param name="answers"></param>
     /// <param name="correctAnswerIndex"></param>
-    public Questions(int order, string text, string[] answers, int correctAnswerIndex, Kontinget space, GameLevel Level, ContextType context)
+    public Questions(int order, string text, string[] answers, int correctAnswerIndex, Kontinent space, GameLevel Level, ContextType context)
     {
-        
         Text = text;
         Answers = answers;
         CorrectAnswerIndex = correctAnswerIndex;
         Space = space;
         Level = Level;
         Context = context;
-        
     }
     /// </summary>
     /// <param name="index"></param>
@@ -41,7 +37,6 @@ class Questions
     {
         return index == CorrectAnswerIndex;
     }
-
 }
 
 
