@@ -15,13 +15,15 @@ class Questions
     public Kontinent Space { get; set; }
     public ContextType Context { get; set; }
 
+    public int QuestionNumber {get ; set;}
+
     /// <summary>
     /// Implatation of parameter.
     /// </summary>
     /// <param name="text"></param>
     /// <param name="answers"></param>
     /// <param name="correctAnswerIndex"></param>
-    public Questions(int order, string text, string[] answers, int correctAnswerIndex, Kontinent space, GameLevel Level, ContextType context)
+    public Questions(int order, string text, string[] answers, int correctAnswerIndex, Kontinent space, GameLevel Level, ContextType context, int questionNumber)
     {
         Text = text;
         Answers = answers;
@@ -29,6 +31,8 @@ class Questions
         Space = space;
         Level = Level;
         Context = context;
+        QuestionNumber = questionNumber;
+
     }
     /// </summary>
     /// <param name="index"></param>
