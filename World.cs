@@ -32,7 +32,7 @@ class World
         desert.AddEdge("door", vurdering);
 
 
-        /// Spørgsmål simulation 
+        /// ADded questions, paramters is (Order, QUestion, answers, correct answer, questionNumber)
         entry.AddQuestion(new Questions(1, "Omkring 700 millioner mennesker lever stadig under ekstrem fattigdom, \nhvor de lever for under 2.15 dollars om dagen. \nHvad er ekstrem fattigdom?", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen." }, 0,1));
         entry.AddQuestion(new Questions(1, "FN’s Verdensmål 1 handler om at afskaffe al fattigdom inden 2030. \nHvad er en vigtig måde at mindske fattigdom på?", new[] { "Give bedre adgang til uddannelse", "Skære ned på hjælpen til de fattigste" }, 0,2));
         corridor.AddQuestion(new Questions(1, "Over 800 millioner mennesker verden over går sultne i seng hver dag. \nHvad er den største grund til, at mange stadig sulter?", new[] { "Der er ikke nok mad i verden", "Mad fordelingen er meget ulige, nogle har for meget, andre har for lidt." }, 1,3));
