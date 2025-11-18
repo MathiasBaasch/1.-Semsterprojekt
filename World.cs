@@ -18,6 +18,7 @@ class World
         Space inside = new Space("Inside");
         Space kitchen = new Space("Kitchen");
         Space desert = new Space("Desert");
+        Space desertp = new Space("Desert pit");
         Space vurdering = new Space("Vurdering");
 
         entry.AddEdge("door", corridor);
@@ -29,7 +30,8 @@ class World
         basement.AddEdge("door", inside);
         inside.AddEdge("door", kitchen);
         kitchen.AddEdge("door", desert);
-        desert.AddEdge("door", vurdering);
+        desert.AddEdge("door", desertp);
+        desertp.AddEdge("door", vurdering);
 
 
         /// ADded questions, paramters is (Order, QUestion, answers, correct answer, questionNumber)
@@ -44,6 +46,8 @@ class World
         inside.AddQuestion(new Questions(1, "INFORMATIONEN \nI Danmark lever mennesker ikke under fattigdomsgrænsen (1,90 USD om dagen). Dette skyldes bl.a Danmarks social sikkerhedsnet. \nHvordan er Danmarks sociale sikkerhedsnet bygget op, og hvordan fjernes fattigdomsgrænsen?", new[] { "Danmark velfærdssystem er bygget således at der er velprøvet krise-håndteringssystemer.", "Gennem fonder og privat invenstering kan det nogenlunde lykkes at løfte den lavindkomstgruppe til over grænsen." }, 0,9));
         kitchen.AddQuestion(new Questions(1, "INFORMATIONEN \nMange børn i fattige lande arbejder is tedet for at gå i skole. Hvorfor er børnearbejde et problem?", new[] { "Fordi børn går glip af uddannelse og fremtidige jobmuligheder", "Fordi børn får mindre fritid" }, 0,10));
         desert.AddQuestion(new Questions(1, "INFORMATIONEN \nMange fattige familier bor i områder uden adgang til rent drikkevand?", new[] { "Fordi det mindsker sygdomme og tid brugt på at hente vand", "Fordi det gør vand dyrere og sværere at få fat i" }, 1,11));
+        desertp.AddQuestion(new Questions(1, "INFORMATIONEN \nHvad betyder det for fattigdommen i samfundet?", new[] { "Flere familier får lavere indkomst og samt dårligere levevilkår", "Har ikke en betydning for fattigdommen" }, 0,12));
+
 
 
 
