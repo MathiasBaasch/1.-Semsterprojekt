@@ -93,14 +93,14 @@ class Space : Path
 
 
                 if (Levels.hunger >= 80)
-                    Console.WriteLine("Dit folk er sultne! Find mad snart!");
+                    Console.WriteLine("Dit folk er ramt af alvorlig sult. Øjnene er matte, kræfterne svinder, og du kan mærke panikken brede sig i landsbyen. Hvis du ikke handler snart, vil flere begynde at falde om. Find mad, før det er for sent!");
                 else if (Levels.hunger <= 20)
-                    Console.WriteLine("Dit folk er mæt og sunde!");
+                    Console.WriteLine("Dit folk er mætte og fulde af energi. Du kan høre latter mellem hytterne, og du ser børn løbe rundt og lege. Landsbyen begynder endelig at føle en form for tryghed igen.");
 
                 if (Levels.poverty >= 80)
-                    Console.WriteLine("Landet er ved at kollapse af fattigdom!");
+                    Console.WriteLine("Fattigdommen er ved at rive landet fra hinanden. Husene forfalder, markerne ligger øde, og folk begynder at miste håbet. Nød og desperation ses i alles øjne. Hvis du ikke ændrer kurs hurtigt, vil samfundet styrte helt sammen.");
                 else if (Levels.poverty <= 20)
-                    Console.WriteLine("Landet har det godt!");
+                    Console.WriteLine("Velstanden spirer i landet igen. Folk har råd til mad, enkle fornødenheder og et trygt sted at sove. Der begynder at komme liv og glæde tilbage i gaderne, og landsbyen blomstrer stille og roligt.");
             }
             else
             {
@@ -114,14 +114,14 @@ class Space : Path
                 Console.ResetColor();
 
                 if (Levels.hunger >= 80)
-                    Console.WriteLine("Dit folk er sultne! Find mad snart!");
+                    Console.WriteLine("Dit folk er ramt af alvorlig sult. Øjnene er matte, kræfterne svinder, og du kan mærke panikken brede sig i landsbyen. Hvis du ikke handler snart, vil flere begynde at falde om. Find mad, før det er for sent!");
                 else if (Levels.hunger <= 20)
-                    Console.WriteLine("Dit folk er mæt og sunde!");
+                    Console.WriteLine("Dit folk er mætte og fulde af energi. Du kan høre latter mellem hytterne, og du ser børn løbe rundt og lege. Landsbyen begynder endelig at føle en form for tryghed igen."");
 
                 if (Levels.poverty >= 80)
-                    Console.WriteLine("Landet er ved at kollapse af fattigdom!");
+                    Console.WriteLine("Fattigdommen er ved at rive landet fra hinanden. Husene forfalder, markerne ligger øde, og folk begynder at miste håbet. Nød og desperation ses i alles øjne. Hvis du ikke ændrer kurs hurtigt, vil samfundet styrte helt sammen.");
                 else if (Levels.poverty <= 20)
-                    Console.WriteLine("Landet har det godt!");
+                    Console.WriteLine("Velstanden spirer i landet igen. Folk har råd til mad, enkle fornødenheder og et trygt sted at sove. Der begynder at komme liv og glæde tilbage i gaderne, og landsbyen blomstrer stille og roligt.");
                 if (Levels.hunger > 99 && Levels.poverty > 99)
                 {
                     Console.WriteLine("Fattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og ender med at dø. Du tabte!");
