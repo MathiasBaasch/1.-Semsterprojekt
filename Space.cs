@@ -108,6 +108,8 @@ class Space : Path
                 Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
                 Levels.IncreaseHunger(1);
                 Levels.IncreasePoverty(1);
+                FejlBesked(q.QuestionNumber);
+       
 
                 Console.ForegroundColor = ConsoleColor.White;
                 Console.WriteLine("fattigdom og sult er steget!!!");
@@ -142,6 +144,45 @@ class Space : Path
             var input = Console.ReadLine();
             if (int.TryParse(input, out int n) && n >= min && n <= max) return n;
             Console.WriteLine("Ugyldigt valg, prøv igen.");
+        }
+    }
+
+    private void FejlBesked(int questionNumber)
+    {
+
+        if(questionNumber == 1)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 1");
+        } else if (questionNumber == 2)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 2");
+        }else if (questionNumber == 3)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 3");
+        }else if (questionNumber == 4)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 4");
+        }else if (questionNumber == 5)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 5");
+        }else if (questionNumber == 6)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 6");
+        }else if (questionNumber == 7)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 7");
+        }else if (questionNumber == 8)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 8");
+        }else if (questionNumber == 9)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 9");
+        }else if (questionNumber == 10)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 10");
+        }else if (questionNumber == 11)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 11");
         }
     }
 }
