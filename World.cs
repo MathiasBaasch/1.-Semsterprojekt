@@ -18,6 +18,14 @@ class World
         Space inside = new Space("Inside");
         Space kitchen = new Space("Kitchen");
         Space desert = new Space("Desert");
+        Space desertp = new Space("Desert pit");
+        Space toilet = new Space("Toilet");
+        Space storageroom = new Space("Storage Room");
+        Space seacretroom = new Space("Seacret Room");
+        
+
+
+
         Space vurdering = new Space("Vurdering");
 
         entry.AddEdge("door", corridor);
@@ -29,8 +37,11 @@ class World
         basement.AddEdge("door", inside);
         inside.AddEdge("door", kitchen);
         kitchen.AddEdge("door", desert);
-        desert.AddEdge("door", vurdering);
-
+        desert.AddEdge("door", desertp);
+        desertp.AddEdge("door", toilet);
+        toilet.AddEdge("door", storageroom);
+        storageroom.AddEdge("door", seacretroom);
+        seacretroom.AddEdge("door", vurdering);
 
         /// ADded questions, paramters is (Order, QUestion, answers, correct answer, questionNumber)
         entry.AddQuestion(new Questions(1, "INFORMATIONEN \nOmkring 700 millioner mennesker lever stadig under ekstrem fattigdom, \nhvor de lever for under 2.15 dollars om dagen. \nHvad er ekstrem fattigdom?", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen." }, 0,1));
@@ -44,6 +55,12 @@ class World
         inside.AddQuestion(new Questions(1, "INFORMATIONEN \nI Danmark lever mennesker ikke under fattigdomsgrænsen (1,90 USD om dagen). Dette skyldes bl.a Danmarks social sikkerhedsnet. \nHvordan er Danmarks sociale sikkerhedsnet bygget op, og hvordan fjernes fattigdomsgrænsen?", new[] { "Danmark velfærdssystem er bygget således at der er velprøvet krise-håndteringssystemer.", "Gennem fonder og privat invenstering kan det nogenlunde lykkes at løfte den lavindkomstgruppe til over grænsen." }, 0,9));
         kitchen.AddQuestion(new Questions(1, "INFORMATIONEN \nMange børn i fattige lande arbejder is tedet for at gå i skole. Hvorfor er børnearbejde et problem?", new[] { "Fordi børn går glip af uddannelse og fremtidige jobmuligheder", "Fordi børn får mindre fritid" }, 0,10));
         desert.AddQuestion(new Questions(1, "INFORMATIONEN \nMange fattige familier bor i områder uden adgang til rent drikkevand?", new[] { "Fordi det mindsker sygdomme og tid brugt på at hente vand", "Fordi det gør vand dyrere og sværere at få fat i" }, 1,11));
+        desertp.AddQuestion(new Questions(1, "INFORMATIONEN \nHvad betyder det for fattigdommen i samfundet?", new[] { "Flere familier får lavere indkomst og samt dårligere levevilkår", "Har ikke en betydning for fattigdommen" }, 0,12));
+        
+        toilet.AddQuestion(new Questions(1, "INFORMATIONEN \nMikrolån giver små beløb til folk der vil starte en lille virksomhed. \nHvad er formålet med mikrolån?", new[] { "At hjælpe folk til at skabe deres egen indkomst", "At gøre folk afhængige af store banker" }, 0,13));
+        storageroom.AddQuestion(new Questions(1, "INFORMATIONEN \nEn pakke bind kan koste lige så meget som en hel dagsløn. \nHvad betyder det for piger i fattige familier?", new[] { "De kan købe bind uden problemer", "De må bruge klude, blade eller papir i stedet." }, 1,14));
+        seacretroom.AddQuestion(new Questions(1, "INFORMATIONEN \nI mange lande har kvinder sværere ved at få arbejde end mænd.  \nHvad betyder det for fattigdommen i samfundet?", new[] { "Flere familier får lavere indkomst og samt dårligere levevilkår", "Har ikke en betydning for fattigdommen" }, 0,15));
+
 
 
 

@@ -177,6 +177,18 @@ class Space : Path
         }else if (questionNumber == 11)
         {
             Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 11");
+        } else if(questionNumber == 12)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 12");
+        }else if(questionNumber == 13)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 13");
+        }else if(questionNumber == 14)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 14");
+        }else if(questionNumber == 15)
+        {
+            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 15");
         }
     }
 }
