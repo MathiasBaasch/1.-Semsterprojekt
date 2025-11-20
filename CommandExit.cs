@@ -11,6 +11,6 @@ class CommandExit : BaseCommand, ICommand
 
     public CommandExit()
     {
-        description = "Stop and exit the game";
+        description = "Stopper spillet";
     }
 }

@@ -38,12 +38,6 @@ class Space : Path
         AskQuestionsIfAny();
     }
 
-
-
-    public void Goodbye()
-    {
-    }
-
     public override Space FollowEdge(string direction)
     {
         return (Space)(base.FollowEdge(direction));

@@ -5,14 +5,14 @@ class CommandGo : BaseCommand, ICommand
 {
     public CommandGo()
     {
-        description = "Follow an exit";
+        description = "Følg en vej";
     }
 
     public void Execute(Context context, string command, string[] parameters)
     {
         if (GuardEq(parameters, 1))
         {
-            Console.WriteLine("I don't seem to know where that is 🤔");
+            Console.WriteLine("Ugyldigt input");
             return;
         }
         context.Transition(parameters[0]);
