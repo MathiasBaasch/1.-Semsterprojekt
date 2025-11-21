@@ -13,172 +13,187 @@ class Space : Path
 
     public void Welcome()
     {
-        //Console.Clear();
-        Console.WriteLine("cleared");
-        Console.ForegroundColor = ConsoleColor.White;
-        Text.CenterText(Player.playername + ", du er nu ved " + name);
-        Console.Write("\nSult: " + Levels.hunger + "%");
-        
-        Text.RightAlignText("Mulige veje:");
-        Console.Write("\nfattigdom: " + Levels.poverty + "%");
-
-        HashSet<string> exits = edges.Keys.ToHashSet();
-        foreach (string exit in exits)
+        if (Path.invalidGo != true)
         {
-            Text.RightAlignText(" - " + exit);
+            Console.Clear();
+            Console.ForegroundColor = ConsoleColor.White;
+            Text.CenterText(Player.playername + ", du er nu ved " + name);
+            Console.Write("\nSult: " + Levels.hunger + "%");
+
+            Text.RightAlignText("Mulige veje:");
+            Console.Write("\nfattigdom: " + Levels.poverty + "%");
+
+            HashSet<string> exits = edges.Keys.ToHashSet();
+            foreach (string exit in exits)
+            {
+                Text.RightAlignText(" - " + exit);
+            }
+
+            //fordeler mellem status og spørgsmål
+            Console.ForegroundColor = ConsoleColor.DarkCyan;
+            int width = Console.WindowWidth;
+            string line = new string('-', width);
+            Console.WriteLine(line);
+
+            Console.ForegroundColor = ConsoleColor.White;
+            AskQuestionsIfAny();
         }
+    }    
 
-        //fordeler mellem status og spørgsmål
-        Console.ForegroundColor = ConsoleColor.DarkCyan;
-        //Console.WriteLine("------------------------------------------------------------------------------------------------------------------------");
-        int width = Console.WindowWidth;
-        string line = new string('-', width);
-        Console.WriteLine(line);
-
-        Console.ForegroundColor = ConsoleColor.White;
-        AskQuestionsIfAny();
-    }
-
-    public override Space FollowEdge(string direction)
-    {
-        return (Space)(base.FollowEdge(direction));
-    }
+public override Space FollowEdge(string direction)
+{
+    return (Space)(base.FollowEdge(direction));
+}
 
     public void AddQuestion(Questions q) => _questions.Add(q);
 
-    private void AskQuestionsIfAny()
-    {
-        if (_asked || _questions.Count == 0) return;
-        RunQuestions();
-        _asked = true;
-    }
+private void AskQuestionsIfAny()
+{
+    if (_asked || _questions.Count == 0) return;
+    RunQuestions();
+    _asked = true;
+}
 
-    private void RunQuestions()
+private void RunQuestions()
+{
+    var ordered = _questions.OrderBy(q => q.Order).ToList();
+    var levels = new Levels();
+    for (int i = 0; i < ordered.Count; i++)
     {
-        var ordered = _questions.OrderBy(q => q.Order).ToList();
-        var levels = new Levels();
-        for (int i = 0; i < ordered.Count; i++)
+        var q = ordered[i];
+        Console.WriteLine();
+        Console.WriteLine($"Spørgsmål {i + 1}/{ordered.Count}: {q.Text}");
+        for (int j = 0; j < q.Answers.Length; j++)
         {
-            var q = ordered[i];
-            Console.WriteLine();
-            Console.WriteLine($"Spørgsmål {i + 1}/{ordered.Count}: {q.Text}");
-            for (int j = 0; j < q.Answers.Length; j++)
-            {
-                Console.WriteLine($" {j + 1}. {q.Answers[j]}");
-            }
+            Console.WriteLine($" {j + 1}. {q.Answers[j]}");
+        }
 
-            int choice = ReadChoice(1, q.Answers.Length);
-            bool correct = q.CheckAnswers(choice - 1);
-            if (correct)
-            {
-                Console.ForegroundColor = ConsoleColor.Green;
-                Console.WriteLine("Korrekt svar!");
-                Levels.DecreaseHunger(1);
-                Levels.DecreasePoverty(1);
+        int choice = ReadChoice(1, q.Answers.Length);
+        bool correct = q.CheckAnswers(choice - 1);
+        if (correct)
+        {
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine("Korrekt svar!");
+            Levels.DecreaseHunger(1);
+            Levels.DecreasePoverty(1);
 
-                Console.ForegroundColor = ConsoleColor.White;
-                Console.WriteLine("fattigdom og sult er faldet!!!");
-                Console.ResetColor();
-
-                if (Levels.hunger < 10 && Levels.poverty < 10)
-                {
-                    Console.WriteLine("Du har reddet landet! Du vandt");
-                    Environment.Exit(0);
-                }
-            }
-            else
-            {
-                Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
-                Levels.IncreaseHunger(1);
-                Levels.IncreasePoverty(1);
-                FejlBesked(q.QuestionNumber);
-       
-
-                Console.ForegroundColor = ConsoleColor.White;
-                Console.WriteLine("fattigdom og sult er steget!!!");
-                Console.ResetColor();
-
-                if (Levels.hunger >= 80)
-                    Console.WriteLine("Dit folk er sultne! Find mad snart!");
-                else if (Levels.hunger <= 20)
-                    Console.WriteLine("Dit folk er mæt og sunde!");
-
-                if (Levels.poverty >= 80)
-                    Console.WriteLine("Landet er ved at kollapse af fattigdom!");
-                else if (Levels.poverty <= 20)
-                    Console.WriteLine("Landet har det godt!");
-                if (Levels.hunger > 99 && Levels.poverty > 99)
-                {
-                    Console.WriteLine("Fattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og ender med at dø. Du tabte!");
-                    Environment.Exit(0);
-                }
-            }
             Console.ForegroundColor = ConsoleColor.White;
-            Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty + "%");
+            Console.WriteLine("fattigdom og sult er faldet!!!");
+            Console.ResetColor();
 
+            if (Levels.hunger < 10 && Levels.poverty < 10)
+            {
+                Console.WriteLine("Du har reddet landet! Du vandt");
+                Environment.Exit(0);
+            }
         }
-    }
+        else
+        {
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
+            Levels.IncreaseHunger(1);
+            Levels.IncreasePoverty(1);
+            FejlBesked(q.QuestionNumber);
 
-    private int ReadChoice(int min, int max)
+
+            Console.ForegroundColor = ConsoleColor.White;
+            Console.WriteLine("fattigdom og sult er steget!!!");
+            Console.ResetColor();
+
+            if (Levels.hunger >= 80)
+                Console.WriteLine("Dit folk er sultne! Find mad snart!");
+            else if (Levels.hunger <= 20)
+                Console.WriteLine("Dit folk er mæt og sunde!");
+
+            if (Levels.poverty >= 80)
+                Console.WriteLine("Landet er ved at kollapse af fattigdom!");
+            else if (Levels.poverty <= 20)
+                Console.WriteLine("Landet har det godt!");
+            if (Levels.hunger > 99 && Levels.poverty > 99)
+            {
+                Console.WriteLine("Fattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og ender med at dø. Du tabte!");
+                Environment.Exit(0);
+            }
+        }
+        Console.ForegroundColor = ConsoleColor.White;
+        Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty + "%");
+
+    }
+}
+
+private int ReadChoice(int min, int max)
+{
+    while (true)
     {
-        while (true)
-        {
-            Console.Write($"Vælg mellem svarmulighed {min} - {max}:");
-            var input = Console.ReadLine();
-            if (int.TryParse(input, out int n) && n >= min && n <= max) return n;
-            Console.WriteLine("Ugyldigt valg, prøv igen.");
-        }
+        Console.Write($"Vælg mellem svarmulighed {min} - {max}:");
+        var input = Console.ReadLine();
+        if (int.TryParse(input, out int n) && n >= min && n <= max) return n;
+        Console.WriteLine("Ugyldigt valg, prøv igen.");
     }
+}
 
-    private void FejlBesked(int questionNumber)
+private void FejlBesked(int questionNumber)
+{
+
+    if (questionNumber == 1)
     {
-
-        if(questionNumber == 1)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 1");
-        } else if (questionNumber == 2)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 2");
-        }else if (questionNumber == 3)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 3");
-        }else if (questionNumber == 4)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 4");
-        }else if (questionNumber == 5)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 5");
-        }else if (questionNumber == 6)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 6");
-        }else if (questionNumber == 7)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 7");
-        }else if (questionNumber == 8)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 8");
-        }else if (questionNumber == 9)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 9");
-        }else if (questionNumber == 10)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 10");
-        }else if (questionNumber == 11)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 11");
-        } else if(questionNumber == 12)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 12");
-        }else if(questionNumber == 13)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 13");
-        }else if(questionNumber == 14)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 14");
-        }else if(questionNumber == 15)
-        {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 15");
-        }
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 1");
     }
+    else if (questionNumber == 2)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 2");
+    }
+    else if (questionNumber == 3)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 3");
+    }
+    else if (questionNumber == 4)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 4");
+    }
+    else if (questionNumber == 5)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 5");
+    }
+    else if (questionNumber == 6)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 6");
+    }
+    else if (questionNumber == 7)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 7");
+    }
+    else if (questionNumber == 8)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 8");
+    }
+    else if (questionNumber == 9)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 9");
+    }
+    else if (questionNumber == 10)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 10");
+    }
+    else if (questionNumber == 11)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 11");
+    }
+    else if (questionNumber == 12)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 12");
+    }
+    else if (questionNumber == 13)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 13");
+    }
+    else if (questionNumber == 14)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 14");
+    }
+    else if (questionNumber == 15)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 15");
+    }
+}
 }
