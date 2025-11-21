@@ -84,17 +84,6 @@ class Space : Path
                     Console.WriteLine("Du har reddet landet! Du vandt");
                     Environment.Exit(0);
                 }
-
-
-                if (Levels.hunger >= 80)
-                    Console.WriteLine("Dit folk er sultne! Find mad snart!");
-                else if (Levels.hunger <= 20)
-                    Console.WriteLine("Dit folk er mæt og sunde!");
-
-                if (Levels.poverty >= 80)
-                    Console.WriteLine("Landet er ved at kollapse af fattigdom!");
-                else if (Levels.poverty <= 20)
-                    Console.WriteLine("Landet har det godt!");
             }
             else
             {
