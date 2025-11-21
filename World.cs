@@ -8,7 +8,31 @@ class World
 
     public World()
     {
-        Space entry = new Space("Entry");
+
+
+          // Main road
+        Space entry = new Space("Landsbyen");
+
+
+        // rooms from the main road
+        Space sidevejen = new Space("Sidevejen");
+        Space markedsplads = new Space("Markedspladsen");
+        Space skole = new Space("Skolen");
+        Space hospital = new Space("Hospitalet");
+        Space bank = new Space("Banken");
+        Space rådhus = new Space("Rådhuset");
+        Space politistation = new Space("Politistationen");
+
+        // rooms for the theme "Fattigdom"
+        Space hjørnet = new Space("Det skumle hjørne");
+        Space skraldespand = new Space("Skraldespanden");
+        Space skraldeposen = new Space("Ved skraldeposen");
+        Space hunden = new Space("Den sultne hund");
+        Space elskabet = new Space("Det ødelagdte elskab");
+
+
+
+// Old rooms for reference
         Space corridor = new Space("Corridor");
         Space cave = new Space("Cave");
         Space pit = new Space("Darkest Pit");
@@ -22,12 +46,28 @@ class World
         Space toilet = new Space("Toilet");
         Space storageroom = new Space("Storage Room");
         Space seacretroom = new Space("Seacret Room");
+        Space vurdering = new Space("Vurdering"); 
+
+
+         //Edges from main road
+        entry.AddEdge("sidevejen", sidevejen);
+        entry.AddEdge("markedsplads", markedsplads);
+        entry.AddEdge("skole", skole);
+        entry.AddEdge("hospital", hospital);
+        entry.AddEdge("bank", bank);
+        entry.AddEdge("rådhus", rådhus);
+        entry.AddEdge("politistation", politistation);
+
+
+        // edges from sidevejen
+        sidevejen.AddEdge("hjørnet", hjørnet);
+        sidevejen.AddEdge("skraldeposen", skraldeposen);
+        sidevejen.AddEdge("skraldespand", skraldespand);
+        sidevejen.AddEdge("hunden", hunden);
+        sidevejen.AddEdge("elskabet", elskabet);
+      
+        //Old edges for refference
         
-
-
-
-        Space vurdering = new Space("Vurdering");
-
         entry.AddEdge("door", corridor);
         corridor.AddEdge("door", cave);
         cave.AddEdge("door", pit);
@@ -42,6 +82,7 @@ class World
         toilet.AddEdge("door", storageroom);
         storageroom.AddEdge("door", seacretroom);
         seacretroom.AddEdge("door", vurdering);
+        
 
         /// ADded questions, paramters is (Order, QUestion, answers, correct answer, questionNumber)
         entry.AddQuestion(new Questions(1, "INFORMATIONEN \nOmkring 700 millioner mennesker lever stadig under ekstrem fattigdom, \nhvor de lever for under 2.15 dollars om dagen. \nHvad er ekstrem fattigdom?", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen." }, 0,1));
