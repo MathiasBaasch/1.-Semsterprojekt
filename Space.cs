@@ -13,7 +13,8 @@ class Space : Path
 
     public void Welcome()
     {
-        Console.Clear();
+        //Console.Clear();
+        Console.WriteLine("cleared");
         Console.ForegroundColor = ConsoleColor.White;
         Text.CenterText(Player.playername + ", du er nu ved " + name);
         Console.Write("\nSult: " + Levels.hunger + "%");

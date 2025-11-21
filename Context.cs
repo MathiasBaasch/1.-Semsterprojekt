@@ -26,6 +26,7 @@ class Context
 
         else
         {
+
             current = next;
 
             if (current.GetName().Trim().ToLower() != "vurdering")
