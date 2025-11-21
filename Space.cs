@@ -194,6 +194,12 @@ private void FejlBesked(int questionNumber)
     else if (questionNumber == 15)
     {
         Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 15");
+    }else if (questionNumber == 16)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 16");
+    }else if (questionNumber == 17)
+    {
+        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 17");
     }
 }
 }
