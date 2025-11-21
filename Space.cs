@@ -13,15 +13,54 @@ class Space : Path
 
     public void Welcome()
     {
-        if (Path.invalidGo != true)
+        if (Path.invalidGo == false)
         {
             Console.Clear();
             Console.ForegroundColor = ConsoleColor.White;
             Text.CenterText(Player.playername + ", du er nu ved " + name);
-            Console.Write("\nSult: " + Levels.hunger + "%");
+            
+            if (Levels.hunger <= 30)
+            {
+                Console.Write("\nSult: ");
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.Write(Levels.hunger +"%");
+                Console.ForegroundColor = ConsoleColor.White;
+
+            }
+            else if (Levels.hunger >= 70)
+            {
+                Console.Write("\nSult: ");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write(Levels.hunger + "%");
+                Console.ForegroundColor = ConsoleColor.White;
+            }
+            else
+            {
+                Console.Write("\nSult: " + Levels.hunger + "%");
+            }
+                
 
             Text.RightAlignText("Mulige veje:");
-            Console.Write("\nfattigdom: " + Levels.poverty + "%");
+
+            if (Levels.poverty <= 30)
+            {
+                Console.Write("\nFattigdom: ");
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.Write(Levels.poverty + "%");
+                Console.ForegroundColor = ConsoleColor.White;
+
+            }
+            else if (Levels.poverty >= 70)
+            {
+                Console.Write("\nFattigdom: ");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.Write(Levels.poverty + "%");
+                Console.ForegroundColor = ConsoleColor.White;
+            }
+            else
+            {
+                Console.Write("\nFattigdom: " + Levels.poverty + "%");
+            }
 
             HashSet<string> exits = edges.Keys.ToHashSet();
             foreach (string exit in exits)
