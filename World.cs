@@ -74,6 +74,15 @@ class World
         entry.AddEdge("rådhus", rådhus);
         entry.AddEdge("politistation", politistation);
 
+        //Back to main road
+        sidevejen.AddEdge("tilbage", entry);
+        markedsplads.AddEdge("tilbage", entry);
+        skole.AddEdge("tilbage", entry);
+        hospital.AddEdge("tilbage", entry);
+        bank.AddEdge("tilbage", entry);
+        rådhus.AddEdge("tilbage", entry);
+        politistation.AddEdge("tilbage", entry);
+
 
         // edges from sidevejen
         sidevejen.AddEdge("hjørnet", hjørnet);
@@ -82,14 +91,31 @@ class World
         sidevejen.AddEdge("hunden", hunden);
         sidevejen.AddEdge("elskabet", elskabet);
 
+        //Back to main road
+
+        hjørnet.AddEdge("tilbage", sidevejen);
+        skraldeposen.AddEdge("tilbage", sidevejen);
+        skraldespand.AddEdge("tilbage", sidevejen);
+        hunden.AddEdge("tilbage", sidevejen);
+        elskabet.AddEdge("tilbage", sidevejen);
+
         // edges from markedsplads
         markedsplads.AddEdge("kassen", kassen);
         markedsplads.AddEdge("køleskab", køleskab);
+
+        //Back to main road
+        kassen.AddEdge("tilbage", markedsplads);
+        køleskab.AddEdge("tilbage", markedsplads);
 
         // edges from skole
 
         skole.AddEdge("tavle", tavle);
         skole.AddEdge("toilet", toilet);
+
+        // Back to main raod
+
+        tavle.AddEdge("tilbage", skole);
+        toilet.AddEdge("tilbage", skole);
 
 
         // edges form hospital
@@ -98,19 +124,39 @@ class World
         hospital.AddEdge("kantine", kantine);
         hospital.AddEdge("fødestue", fødestue);
 
+        // Back to main road
+
+        depot.AddEdge("tilbage", hospital);
+        kantine.AddEdge("tilbage", hospital);
+        fødestue.AddEdge("tilbage", hospital);
+
         // edges from bank
 
         bank.AddEdge("mødelokale", mødelokale);
+
+    // Back to main road
+
+        mødelokale.AddEdge("tilbage", bank);
 
         // edges from Rådhus
 
         rådhus.AddEdge("kontor", kontoret);
         rådhus.AddEdge("bestyrelsen", bestyrelsen);
 
+        //Back to main road
+
+        kontoret.AddEdge("tilbage", rådhus);
+        bestyrelsen.AddEdge("tilbage", rådhus);
+
         // edges from politistation
 
         politistation.AddEdge("cellen", cellen);
         politistation.AddEdge("omklædning", omklædningsrum);
+
+        //Back to main road
+
+        cellen.AddEdge("tilbage", politistation);
+        omklædningsrum.AddEdge("tilbage", politistation);
 
       
         //Final room when all questions have ben answered
