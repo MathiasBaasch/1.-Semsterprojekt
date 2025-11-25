@@ -65,7 +65,12 @@ class Space : Path
             HashSet<string> exits = edges.Keys.ToHashSet();
             foreach (string exit in exits)
             {
-                Text.RightAlignText(" - " + exit);
+                string text = " - " + exit;
+                int left = Console.WindowWidth - text.Length;
+
+                if(left < 0) left = 0;
+                Console.SetCursorPosition(left, Console.CursorTop);
+                Console.WriteLine(text);
             }
 
             //fordeler mellem status og spørgsmål
