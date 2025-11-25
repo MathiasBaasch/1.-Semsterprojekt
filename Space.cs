@@ -97,8 +97,12 @@ public override Space FollowEdge(string direction)
 private void AskQuestionsIfAny(){
 if(_asked || _questions.Count == 0)
         {   
-            Console.WriteLine("Det ser meget bekendt ud, måske du allerde har været her?");
-            return;
+         HashSet<string> exits = edges.Keys.ToHashSet();
+
+         if (exits.Count == 1 && exits.Contains("tilbage"))
+            {
+                Console.WriteLine("Her ser meget bekendt ud, måske du har være her før?");
+            }
         }
         else
         {
