@@ -109,6 +109,8 @@ if(_asked || _questions.Count == 0)
             }
             if (exits.Contains("kassen"))
             {
+                Console.WriteLine("Du er nu på markedspladsen. Her prøver familier at købe mad, men priserne skifter hele tiden, og mange har ikke råd til nok.");
+                Console.WriteLine("");
                 Console.WriteLine("Universal adgang til sikker, nærende og tilstrækkelig mad. Når der måles på en andelen af befolkningen, hvis fødevareforbruget er utilstrækkeligt ift. Diætenerginiveauer, der er nødvendig for at leve et normalt, sundt og aktivt liv. Minimumskrav er vurderet efter alder, køn, vægt, aktivitetesniveauer. Underernæring bremser den fysiske udvikling hos børn og kan svække modstandsdygtigheden for forskellige sygdomme. ");
             }
 
