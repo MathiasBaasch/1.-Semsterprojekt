@@ -4,7 +4,10 @@
 
 class Space : Path
 {
-
+           // Must be static so its the same across all obejcts
+        static int anwseredquestions = 0;
+        static int questionsleft = 17;
+        int rumIalt = 17;
     private readonly List<Questions> _questions = new();
     private bool _asked = false;
     public Space(String name) : base(name)
@@ -91,13 +94,34 @@ public override Space FollowEdge(string direction)
 
     public void AddQuestion(Questions q) => _questions.Add(q);
 
-private void AskQuestionsIfAny()
-{
-    if (_asked || _questions.Count == 0) return;
-    RunQuestions();
-    _asked = true;
+private void AskQuestionsIfAny(){
+if(_asked || _questions.Count == 0)
+        {   
+            Console.WriteLine("Det ser meget bekendt ud, måske du allerde har været her?");
+            return;
+        }
+        else
+        {
+            RunQuestions();
+            _asked = true;
+        }
+
 }
 
+public void checkIfDone()
+{
+    Console.WriteLine("Du har nu været igennem " + anwseredquestions + " spørgsmål ud af " + rumIalt);
+
+    if (anwseredquestions == 2)
+    {
+        Console.WriteLine("Spillet er nu færdigt, din landsby endte med en sult på " + Levels.hunger + "% og en fattig dom på " + Levels.poverty + "%");
+        Environment.Exit(0);
+    }
+}
+
+
+
+ 
 private void RunQuestions()
 {
     var ordered = _questions.OrderBy(q => q.Order).ToList();
@@ -113,6 +137,7 @@ private void RunQuestions()
         }
 
         int choice = ReadChoice(1, q.Answers.Length);
+      
         bool correct = q.CheckAnswers(choice - 1);
         if (correct)
         {
@@ -127,8 +152,7 @@ private void RunQuestions()
 
             if (Levels.hunger < 10 && Levels.poverty < 10)
             {
-                Console.WriteLine("Du har reddet landet! Du vandt");
-                Environment.Exit(0);
+                Console.WriteLine("Dit land har det godt, fortsæt det gode arbejde!" + " du mangler stadig " + questionsleft + " spørgsmål");
             }
         }
         else
@@ -161,9 +185,17 @@ private void RunQuestions()
         }
         Console.ForegroundColor = ConsoleColor.White;
         Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty + "%");
+        questionsleft--;
+        anwseredquestions++;
+        checkIfDone();
 
     }
+
 }
+
+
+
+
 
 private int ReadChoice(int min, int max)
 {
