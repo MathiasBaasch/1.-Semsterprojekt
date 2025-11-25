@@ -61,9 +61,6 @@ class World
         Space omklædningsrum = new Space("Omklædningsrummet");
 
 
-        // Final room
-        Space vurdering = new Space("Vurdering"); 
-
 
          //Edges from main road
         entry.AddEdge("sidevejen", sidevejen);
@@ -158,11 +155,6 @@ class World
         cellen.AddEdge("tilbage", politistation);
         omklædningsrum.AddEdge("tilbage", politistation);
 
-      
-        //Final room when all questions have ben answered
-    
-        omklædningsrum.AddEdge("door", vurdering);
-        
 
         /// ADded questions, paramters is (Order, QUestion, answers, correct answer, questionNumber)
         hjørnet.AddQuestion(new Questions(1, "Hvad er ekstrem fattigdom?", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen." }, 0,1));
