@@ -103,6 +103,15 @@ if(_asked || _questions.Count == 0)
             {
                 Console.WriteLine("Her ser meget bekendt ud, måske du har være her før?");
             }
+            if (exits.Contains("hjørnet"))
+            {
+                Console.WriteLine("Ekstrem fattigdom er faldet gennem generationer, i dag er der mere end 1,5 milliarder færre mennesker der bor under den internationale fattigdomslinje $ 3 pr. COVID-19 pandemi havde en dødelige indflydelse på verdens fattigste. Ifølge Verdensbanken steg antallet af mennesker i ekstrem fattigdom med ca. 50 millioner mellem 2019 og 2020 og markerede den første betydelige stigning i en generation. Siden 2020 er fremskridt med at reducere ekstrem fattigdom genoptaget, men i et langsommere tempo end før");
+            }
+            if (exits.Contains("kassen"))
+            {
+                Console.WriteLine("Universal adgang til sikker, nærende og tilstrækkelig mad. Når der måles på en andelen af befolkningen, hvis fødevareforbruget er utilstrækkeligt ift. Diætenerginiveauer, der er nødvendig for at leve et normalt, sundt og aktivt liv. Minimumskrav er vurderet efter alder, køn, vægt, aktivitetesniveauer. Underernæring bremser den fysiske udvikling hos børn og kan svække modstandsdygtigheden for forskellige sygdomme. ");
+            }
+
         }
         else
         {
@@ -116,7 +125,7 @@ public void checkIfDone()
 {
     Console.WriteLine("Du har nu været igennem " + anwseredquestions + " spørgsmål ud af " + rumIalt);
 
-    if (anwseredquestions == 2)
+    if (anwseredquestions == 17)
     {
         Console.WriteLine("Spillet er nu færdigt, din landsby endte med en sult på " + Levels.hunger + "% og en fattig dom på " + Levels.poverty + "%");
         Environment.Exit(0);
@@ -217,15 +226,15 @@ private void FejlBesked(int questionNumber)
 
     if (questionNumber == 1)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 1");
+        Console.WriteLine("Den internationale fattigdomsgrænse er 2.15 dollars om dagen, hvilket er 15 kroner om dagen");
     }
     else if (questionNumber == 2)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 2");
+        Console.WriteLine("Hvis man giver bedre adgang til uddanelse giver de bedre jobmuligheder som fører til højere lønninger");
     }
     else if (questionNumber == 3)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 3");
+        Console.WriteLine("Der er nok mad i verden, hvis man fordeler det rigtigt. F.eks smider vi ofte god mad ud i Danmark mens andre slet ikke har mad");
     }
     else if (questionNumber == 4)
     {
