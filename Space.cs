@@ -117,7 +117,7 @@ if(_asked || _questions.Count == 0)
             {
                 Console.WriteLine("Du står nu ved skolen. Mange børn vil gerne lære, men fattigdommen gør, at nogle må arbejde i stedet.");
                 Console.WriteLine("");
-                Console.WriteLine("Verden over går 124 millioner børn og unge ikke i skole. Enten fordi de er for fattige, bor for langt fra en skole, er handicappede eller slet og ret fordi de er piger. \nMed de nye 2030-mål for verdens udvikling har verdens lande igen sat sig for at få alle børn og unge i skole. \nPersoner, som fuldfører grundskolen og tager en kompetencegivende uddannelse, har langt bedre muligheder for at få en tilværelse med et arbejde, hvor de kan forsørge sig selv og deres familie");
+                Console.WriteLine("Verden over går 124 millioner børn og unge ikke i skole. Enten fordi de er for fattige, bor for langt fra en skole, \ner handicappede eller slet og ret fordi de er piger. Med de nye 2030-mål for verdens udvikling har verdens lande igen sat sig for at få alle børn og unge i skole. \nPersoner, som fuldfører grundskolen og tager en kompetencegivende uddannelse, har langt bedre muligheder for at få en tilværelse med et arbejde, hvor de kan forsørge sig selv og deres familie");
             }
 
         }
