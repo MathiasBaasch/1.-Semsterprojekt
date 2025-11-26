@@ -105,13 +105,19 @@ if(_asked || _questions.Count == 0)
             }
             if (exits.Contains("hjørnet"))
             {
-                Console.WriteLine("Ekstrem fattigdom er faldet gennem generationer, i dag er der mere end 1,5 milliarder færre mennesker der bor under den internationale fattigdomslinje $ 3 pr. COVID-19 pandemi havde en dødelige indflydelse på verdens fattigste. Ifølge Verdensbanken steg antallet af mennesker i ekstrem fattigdom med ca. 50 millioner mellem 2019 og 2020 og markerede den første betydelige stigning i en generation. Siden 2020 er fremskridt med at reducere ekstrem fattigdom genoptaget, men i et langsommere tempo end før");
+                Console.WriteLine("Ekstrem fattigdom er faldet gennem generationer, i dag er der mere end 1,5 milliarder færre mennesker der bor under den internationale fattigdomslinje $ 3 pr. COVID-19 pandemi havde en dødelige indflydelse på verdens fattigste. \nIfølge Verdensbanken steg antallet af mennesker i ekstrem fattigdom med ca. 50 millioner mellem 2019 og 2020 og markerede den første betydelige stigning i en generation. \nSiden 2020 er fremskridt med at reducere ekstrem fattigdom genoptaget, men i et langsommere tempo end før");
             }
             if (exits.Contains("kassen"))
             {
                 Console.WriteLine("Du er nu på markedspladsen. Her prøver familier at købe mad, men priserne skifter hele tiden, og mange har ikke råd til nok.");
                 Console.WriteLine("");
-                Console.WriteLine("Universal adgang til sikker, nærende og tilstrækkelig mad. Når der måles på en andelen af befolkningen, hvis fødevareforbruget er utilstrækkeligt ift. Diætenerginiveauer, der er nødvendig for at leve et normalt, sundt og aktivt liv. Minimumskrav er vurderet efter alder, køn, vægt, aktivitetesniveauer. Underernæring bremser den fysiske udvikling hos børn og kan svække modstandsdygtigheden for forskellige sygdomme. ");
+                Console.WriteLine("Når FN måler, om folk får den energi, man har brug for at leve et normalt og aktivt liv. \nDen mængde mad man har brug for, afhænger af alder, køn, vægt og hvor meget aktiv man er. \nsNår børn ikke får nok mad, kan de have svært ved at vokse og blive stærke, og lettere blive syge.");
+            }
+            if (exits.Contains("tavle"))
+            {
+                Console.WriteLine("Du står nu ved skolen. Mange børn vil gerne lære, men fattigdommen gør, at nogle må arbejde i stedet.");
+                Console.WriteLine("");
+                Console.WriteLine("Verden over går 124 millioner børn og unge ikke i skole. Enten fordi de er for fattige, bor for langt fra en skole, er handicappede eller slet og ret fordi de er piger. \nMed de nye 2030-mål for verdens udvikling har verdens lande igen sat sig for at få alle børn og unge i skole. \nPersoner, som fuldfører grundskolen og tager en kompetencegivende uddannelse, har langt bedre muligheder for at få en tilværelse med et arbejde, hvor de kan forsørge sig selv og deres familie");
             }
 
         }
