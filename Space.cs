@@ -240,15 +240,15 @@ private void FejlBesked(int questionNumber)
     }
     else if (questionNumber == 4)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 4");
+        Console.WriteLine("Hvis madpriserne stiger, har fattig familier endnu sværre ved at få råd til \nnok mad. Det betyder ofte, at de må springe måltider over, undlade skolegang eller spare på sundhed.");
     }
     else if (questionNumber == 5)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 5");
+        Console.WriteLine("Danmark har et omfattende velfærdssystem med kontanthjælp, boligstøtte, \ngratis sundhedsvæsen og gratis uddannelse, som beskytter borgere mod ekstrem fattigdom.");
     }
     else if (questionNumber == 6)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 6");
+        Console.WriteLine("Børnearbejde holder børn væk fra skole, skader deres helbred og\n fastholder familier i fattigdom, fordi børnene ikke får uddannelse til bedre job som voksne.");
     }
     else if (questionNumber == 7)
     {
