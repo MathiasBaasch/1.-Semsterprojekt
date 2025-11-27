@@ -270,27 +270,27 @@ private void FejlBesked(int questionNumber)
     }
     else if (questionNumber == 10)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 10");
+        Console.WriteLine("Børnearbejde holder børn væk fra skole, skader deres helbred og fastholder familier i fattigdom, fordi børnene ikke får uddannelse til bedre job som voksne.");
     }
     else if (questionNumber == 11)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 11");
+        Console.WriteLine("Uden rent vand bliver folk ofte syge, kan ikke arbejde eller gå i skole, og familier bruger mange penge på behandling. Rent vand giver sundhed og tid til arbejde og uddannelse.");
     }
     else if (questionNumber == 12)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 12");
+        Console.WriteLine("Når kvinder ikke kan arbejde, mister familier en vigtig indkomst. Det gør samfundet fattigere, fordi halvdelen af befolkningens talent og arbejdskraft ikke bliver brugt.");
     }
     else if (questionNumber == 13)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 13");
+        Console.WriteLine("Mikrolån skal hjælpe fattige mennesker med at starte små virksomheder, købe dyr, frø eller værktøj, så det kan tjene penge og forbedre deres livsvilkår.");
     }
     else if (questionNumber == 14)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 14");
+        Console.WriteLine("Når kvinder ikke er repræsenteret i politik, bliver lovgivningen mindre retfærdig. Samfundet går glip af vigtig viden og erfaring, og beslutningerne bliver mindre effektive.");
     }
     else if (questionNumber == 15)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 15");
+        Console.WriteLine("Når kvinder bliver underbetalt, tjener familierne samlet mindre. Det gør det sværere at betale for mad, skolegang og sundhed, og det fastholder både kvinder og deres børn i fattigdom.");
     }else if (questionNumber == 16)
     {
         Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 16");
