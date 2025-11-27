@@ -29,6 +29,7 @@ class Space : Path
                 Console.Write(Levels.hunger +"%");
                 Console.ForegroundColor = ConsoleColor.White;
 
+<<<<<<< HEAD
             }
             else if (Levels.hunger >= 70)
             {
@@ -40,6 +41,50 @@ class Space : Path
             else
             {
                 Console.Write("\nSult: " + Levels.hunger + "%");
+=======
+                if (Levels.hunger < 10 && Levels.poverty < 10)
+                {
+                    Console.WriteLine("Du har reddet landet! Du vandt");
+                    Environment.Exit(0);
+                }
+
+
+                if (Levels.hunger >= 80)
+                    Console.WriteLine("Dit folk er ramt af alvorlig sult. Øjnene er matte, kræfterne svinder, og du kan mærke panikken brede sig i landsbyen. Hvis du ikke handler snart, vil flere begynde at falde om. Find mad, før det er for sent!");
+                else if (Levels.hunger <= 20)
+                    Console.WriteLine("Dit folk er mætte og fulde af energi. Du kan høre latter mellem hytterne, og du ser børn løbe rundt og lege. Landsbyen begynder endelig at føle en form for tryghed igen.");
+
+                if (Levels.poverty >= 80)
+                    Console.WriteLine("Fattigdommen er ved at rive landet fra hinanden. Husene forfalder, markerne ligger øde, og folk begynder at miste håbet. Nød og desperation ses i alles øjne. Hvis du ikke ændrer kurs hurtigt, vil samfundet styrte helt sammen.");
+                else if (Levels.poverty <= 20)
+                    Console.WriteLine("Velstanden spirer i landet igen. Folk har råd til mad, enkle fornødenheder og et trygt sted at sove. Der begynder at komme liv og glæde tilbage i gaderne, og landsbyen blomstrer stille og roligt.");
+            }
+            else
+            {
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
+                Levels.IncreaseHunger(1);
+                Levels.IncreasePoverty(1);
+
+                Console.ForegroundColor = ConsoleColor.White;
+                Console.WriteLine("fattigdom og sult er steget!!!");
+                Console.ResetColor();
+
+                if (Levels.hunger >= 80)
+                    Console.WriteLine("Dit folk er ramt af alvorlig sult. Øjnene er matte, kræfterne svinder, og du kan mærke panikken brede sig i landsbyen. Hvis du ikke handler snart, vil flere begynde at falde om. Find mad, før det er for sent!");
+                else if (Levels.hunger <= 20)
+                    Console.WriteLine("Dit folk er mætte og fulde af energi. Du kan høre latter mellem hytterne, og du ser børn løbe rundt og lege. Landsbyen begynder endelig at føle en form for tryghed igen."");
+
+                if (Levels.poverty >= 80)
+                    Console.WriteLine("Fattigdommen er ved at rive landet fra hinanden. Husene forfalder, markerne ligger øde, og folk begynder at miste håbet. Nød og desperation ses i alles øjne. Hvis du ikke ændrer kurs hurtigt, vil samfundet styrte helt sammen.");
+                else if (Levels.poverty <= 20)
+                    Console.WriteLine("Velstanden spirer i landet igen. Folk har råd til mad, enkle fornødenheder og et trygt sted at sove. Der begynder at komme liv og glæde tilbage i gaderne, og landsbyen blomstrer stille og roligt.");
+                if (Levels.hunger > 99 && Levels.poverty > 99)
+                {
+                    Console.WriteLine("Fattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og ender med at dø. Du tabte!");
+                    Environment.Exit(0);
+                }
+>>>>>>> 615d657d8c9aa4e3593e70c392c0863fbc77dec0
             }
                 
 
@@ -270,27 +315,27 @@ private void FejlBesked(int questionNumber)
     }
     else if (questionNumber == 10)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 10");
+        Console.WriteLine("Børnearbejde holder børn væk fra skole, skader deres helbred og fastholder familier i fattigdom, fordi børnene ikke får uddannelse til bedre job som voksne.");
     }
     else if (questionNumber == 11)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 11");
+        Console.WriteLine("Uden rent vand bliver folk ofte syge, kan ikke arbejde eller gå i skole, og familier bruger mange penge på behandling. Rent vand giver sundhed og tid til arbejde og uddannelse.");
     }
     else if (questionNumber == 12)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 12");
+        Console.WriteLine("Når kvinder ikke kan arbejde, mister familier en vigtig indkomst. Det gør samfundet fattigere, fordi halvdelen af befolkningens talent og arbejdskraft ikke bliver brugt.");
     }
     else if (questionNumber == 13)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 13");
+        Console.WriteLine("Mikrolån skal hjælpe fattige mennesker med at starte små virksomheder, købe dyr, frø eller værktøj, så det kan tjene penge og forbedre deres livsvilkår.");
     }
     else if (questionNumber == 14)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 14");
+        Console.WriteLine("Når kvinder ikke er repræsenteret i politik, bliver lovgivningen mindre retfærdig. Samfundet går glip af vigtig viden og erfaring, og beslutningerne bliver mindre effektive.");
     }
     else if (questionNumber == 15)
     {
-        Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 15");
+        Console.WriteLine("Når kvinder bliver underbetalt, tjener familierne samlet mindre. Det gør det sværere at betale for mad, skolegang og sundhed, og det fastholder både kvinder og deres børn i fattigdom.");
     }else if (questionNumber == 16)
     {
         Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 16");
