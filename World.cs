@@ -157,23 +157,23 @@ class World
 
 
         /// ADded questions, paramters is (Order, QUestion, answers, correct answer, questionNumber)
-        hjørnet.AddQuestion(new Questions(1, "Hvad er ekstrem fattigdom?", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen." }, 0,1));
-        skraldespand.AddQuestion(new Questions(1, "Hvad er en vigtig måde at mindske fattigdom på?", new[] { "Give bedre adgang til uddannelse", "Skære ned på hjælpen til de fattigste" }, 0,2));
-        kassen.AddQuestion(new Questions(1, "Hvad er den største grund til, at mange stadig sulter?", new[] { "Der er ikke nok mad i verden", "Mad fordelingen er meget ulige, nogle har for meget, andre har for lidt." }, 1,3));
-        skraldeposen.AddQuestion(new Questions(1, "Hvad sker der, hvis madpriserne stiger kraftigt?", new[] { "Fattige familier får råd til flere ting", "De får endnu sværere ved at købe mad" }, 1,4));
-        tavle.AddQuestion(new Questions(1, "Hvorfor hjælper uddannelse mod fattigdom?", new[] { "Fordi man får bedre jobmuligheder og viden", "Fordi man ikke skal arbejde i skolen" }, 0,5));
-        fødestue.AddQuestion(new Questions(1, "Hvad betyder det for piger i fattige familier?", new[] { "De kan købe bind uden problemer", "De må bruge klude, blade eller papir i stedet" }, 1,6));
-        køleskab.AddQuestion(new Questions(1, "Hvad kunne mindske madspild mest?", new[] { "Købe mere mad end man har brug for", "Planlægge indkøb og opbevare mad bedre." }, 1,7));
-        depot.AddQuestion(new Questions(1, "Hvordan påvirker det forældrenes valg?", new[] { "De får ofte flere børn som “sikkerhed”", "De vælger at få færre børn" }, 0,8));
-        hunden.AddQuestion(new Questions(1, "Hvordan er Danmarks sociale sikkerhedsnet bygget op, og hvordan fjernes fattigdomsgrænsen?", new[] { "Danmark velfærdssystem er bygget således at der er velprøvet krise-håndteringssystemer.", "Gennem fonder og privat invenstering kan det nogenlunde lykkes at løfte den lavindkomstgruppe til over grænsen." }, 0,9));
-        elskabet.AddQuestion(new Questions(1, "Hvorfor er børnearbejde et problem?", new[] { "Fordi børn går glip af uddannelse og fremtidige jobmuligheder", "Fordi børn får mindre fritid" }, 0,10));
-        kantine.AddQuestion(new Questions(1, "Hvorfor er rent drikkevand vigtigt for at bekæmpe fattigdom?", new[] { "Fordi det mindsker sygdomme og tid brugt på at hente vand", "Fordi det gør vand dyrere og sværere at få fat i" }, 1,11));
-        toilet.AddQuestion(new Questions(1, "Hvorfor er det et problem at kvinder har sværre ved at finde et arbejde end mænd?", new[] { "Flere familier får lavere indkomst og samt dårligere levevilkår", "Har ikke en betydning for fattigdommen" }, 0,12));
-        mødelokale.AddQuestion(new Questions(1, "Hvad er formålet med mikrolån?", new[] { "At hjælpe folk til at skabe deres egen indkomst", "At gøre folk afhængige af store banker" }, 0,13));
-        kontoret.AddQuestion(new Questions(1, "En pakke bind kan koste mange penge, hvad betyder det for fattige piger?", new[] { "De kan købe bind uden problemer", "De må bruge klude, blade eller papir i stedet." }, 1,14));
-        bestyrelsen.AddQuestion(new Questions(1, "Mænd kan har nemmere ved at få et job en kvinder, hvad kan det have af betydning?", new[] { "Flere familier får lavere indkomst og samt dårligere levevilkår", "Har ikke en betydning for fattigdommen" }, 0,15));
-        cellen.AddQuestion(new Questions(1, "Hvordan kan fattigdom øge risikoen for, at unge involvere sig i kriminalitet?", new[] { "Fattigdom har ingen betydning for unges risiko for kriminalitet", "Unge søger spædning, fælleskab og penge gennem kriminalitet" }, 1,16));
-        omklædningsrum.AddQuestion(new Questions(1, "Hvad er et eksempel på kriminalitet drevet af fattigdom?", new[] { "At stjæne basale nødvendigheder som mad og hygiejneartikler", "At slå folk på gaden for sjov" }, 0,17));
+        hjørnet.AddQuestion(new Questions("Hvad er ekstrem fattigdom?", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen." }, 0,1));
+        skraldespand.AddQuestion(new Questions("Hvad er en vigtig måde at mindske fattigdom på?", new[] { "Give bedre adgang til uddannelse", "Skære ned på hjælpen til de fattigste" }, 0,2));
+        kassen.AddQuestion(new Questions("Hvad er den største grund til, at mange stadig sulter?", new[] { "Der er ikke nok mad i verden", "Mad fordelingen er meget ulige, nogle har for meget, andre har for lidt." }, 1,3));
+        skraldeposen.AddQuestion(new Questions("Hvad sker der, hvis madpriserne stiger kraftigt?", new[] { "Fattige familier får råd til flere ting", "De får endnu sværere ved at købe mad" }, 1,4));
+        tavle.AddQuestion(new Questions("Hvorfor hjælper uddannelse mod fattigdom?", new[] { "Fordi man får bedre jobmuligheder og viden", "Fordi man ikke skal arbejde i skolen" }, 0,5));
+        fødestue.AddQuestion(new Questions("Hvad betyder det for piger i fattige familier?", new[] { "De kan købe bind uden problemer", "De må bruge klude, blade eller papir i stedet" }, 1,6));
+        køleskab.AddQuestion(new Questions("Hvad kunne mindske madspild mest?", new[] { "Købe mere mad end man har brug for", "Planlægge indkøb og opbevare mad bedre." }, 1,7));
+        depot.AddQuestion(new Questions("Hvordan påvirker det forældrenes valg?", new[] { "De får ofte flere børn som “sikkerhed”", "De vælger at få færre børn" }, 0,8));
+        hunden.AddQuestion(new Questions("Hvordan er Danmarks sociale sikkerhedsnet bygget op, og hvordan fjernes fattigdomsgrænsen?", new[] { "Danmark velfærdssystem er bygget således at der er velprøvet krise-håndteringssystemer.", "Gennem fonder og privat invenstering kan det nogenlunde lykkes at løfte den lavindkomstgruppe til over grænsen." }, 0,9));
+        elskabet.AddQuestion(new Questions("Hvorfor er børnearbejde et problem?", new[] { "Fordi børn går glip af uddannelse og fremtidige jobmuligheder", "Fordi børn får mindre fritid" }, 0,10));
+        kantine.AddQuestion(new Questions("Hvorfor er rent drikkevand vigtigt for at bekæmpe fattigdom?", new[] { "Fordi det mindsker sygdomme og tid brugt på at hente vand", "Fordi det gør vand dyrere og sværere at få fat i" }, 1,11));
+        toilet.AddQuestion(new Questions("Hvorfor er det et problem at kvinder har sværre ved at finde et arbejde end mænd?", new[] { "Flere familier får lavere indkomst og samt dårligere levevilkår", "Har ikke en betydning for fattigdommen" }, 0,12));
+        mødelokale.AddQuestion(new Questions("Hvad er formålet med mikrolån?", new[] { "At hjælpe folk til at skabe deres egen indkomst", "At gøre folk afhængige af store banker" }, 0,13));
+        kontoret.AddQuestion(new Questions("En pakke bind kan koste mange penge, hvad betyder det for fattige piger?", new[] { "De kan købe bind uden problemer", "De må bruge klude, blade eller papir i stedet." }, 1,14));
+        bestyrelsen.AddQuestion(new Questions("Mænd kan har nemmere ved at få et job en kvinder, hvad kan det have af betydning?", new[] { "Flere familier får lavere indkomst og samt dårligere levevilkår", "Har ikke en betydning for fattigdommen" }, 0,15));
+        cellen.AddQuestion(new Questions("Hvordan kan fattigdom øge risikoen for, at unge involvere sig i kriminalitet?", new[] { "Fattigdom har ingen betydning for unges risiko for kriminalitet", "Unge søger spædning, fælleskab og penge gennem kriminalitet" }, 1,16));
+        omklædningsrum.AddQuestion(new Questions("Hvad er et eksempel på kriminalitet drevet af fattigdom?", new[] { "At stjæne basale nødvendigheder som mad og hygiejneartikler", "At slå folk på gaden for sjov" }, 0,17));
 
 
 

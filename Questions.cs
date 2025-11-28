@@ -3,14 +3,14 @@ using System.Diagnostics.Contracts;
 
 class Questions
 {
-    public int Order { get; set; }
-    public string Text { get; set; }
-    public string[] Answers { get; set; }
-    public int CorrectAnswerIndex { get; set; }
+    public int Order;
+    public string Text;
+    public string[] Answers;
+    public int CorrectAnswerIndex;
 
-    public int QuestionNumber {get ; set;}
+    public int QuestionNumber;
 
-    public Questions(int order, string text, string[] answers, int correctAnswerIndex, int questionNumber)
+    public Questions(string text, string[] answers, int correctAnswerIndex, int questionNumber)
     {
         Text = text;
         Answers = answers;
