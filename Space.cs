@@ -199,8 +199,8 @@ class Space : Path
                     Console.WriteLine("Velstanden spirer i landet igen. Folk har råd til mad, enkle fornødenheder og et trygt sted at sove. Der begynder at komme liv og glæde tilbage i gaderne, og landsbyen blomstrer stille og roligt.");
                 if (Levels.hunger > 99 && Levels.poverty > 99)
                 {
-                    Console.WriteLine("Fattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og ender med at dø. Du tabte!");
-                    Environment.Exit(0);
+                    Console.WriteLine("Fattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og er meget tæt på at dø!");
+                    checkIfDone();
                 }
             }
             Console.ForegroundColor = ConsoleColor.White;
@@ -251,15 +251,15 @@ class Space : Path
         }
         else if (questionNumber == 7)
         {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 7");
+            Console.WriteLine("Bedre opbevaring, transport og planlægning i hele fødevarekæden, især i fattige lande, hvor maden tit går til spilde før den når frem til forbrugerne.");
         }
         else if (questionNumber == 8)
         {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 8");
+            Console.WriteLine("Forældre får ofte flere børn som en “sikkerhed”, fordi nogle risikerer at dø. Det gør familierne endnu fattigere, da ressourcerne skal deles mellem flere.");
         }
         else if (questionNumber == 9)
         {
-            Console.WriteLine("TESTER, DETTE ER FEJL BESKED TIL SPG 9");
+            Console.WriteLine("Danmark har et omfattende velfærdssystem med kontanthjælp, boligstøtte, gratis sundhedsvæsen og gratis uddannelse, som beskytter borgere mod ekstrem fattigdom.");
         }
         else if (questionNumber == 10)
         {
