@@ -104,43 +104,43 @@ class Space : Path
             }
             if (exits.Contains("hjørnet"))
             {
-                Console.WriteLine("Ekstrem fattigdom er faldet gennem generationer, i dag er der mere end 1,5 milliarder færre mennesker der bor under den internationale fattigdomslinje $ 3 pr. COVID-19 pandemi havde en dødelige indflydelse på verdens fattigste. \nIfølge Verdensbanken steg antallet af mennesker i ekstrem fattigdom med ca. 50 millioner mellem 2019 og 2020 og markerede den første betydelige stigning i en generation. \nSiden 2020 er fremskridt med at reducere ekstrem fattigdom genoptaget, men i et langsommere tempo end før");
+                Console.WriteLine("Ekstrem fattigdom er faldet gennem generationer, i dag er der mere end 1,5 milliarder færre mennesker der bor under den internationale fattigdomslinje $ 2 pr. dag. \nCOVID-19 pandemi havde en dødelige indflydelse på verdens fattigste. \nIfølge Verdensbanken steg antallet af mennesker i ekstrem fattigdom med ca. 50 millioner mellem 2019 og 2020 og \nmarkerede den første betydelige stigning i en generation. \nSiden 2020 er fremskridt med at reducere ekstrem fattigdom genoptaget, men i et langsommere tempo end før");
             }
             if (exits.Contains("kassen"))
             {
-                Console.WriteLine("Du er nu på markedspladsen. Her prøver familier at købe mad, men priserne skifter hele tiden, og mange har ikke råd til nok.");
+                Console.WriteLine("Du er nu på markedspladsen. Her prøver familier at købe mad, men priserne skifter hele tiden, \nog mange har ikke råd til nok mad til at få en sund og nærende kost.");
                 Console.WriteLine("");
-                Console.WriteLine("Når FN måler, om folk får den energi, man har brug for at leve et normalt og aktivt liv. \nDen mængde mad man har brug for, afhænger af alder, køn, vægt og hvor meget aktiv man er. \nsNår børn ikke får nok mad, kan de have svært ved at vokse og blive stærke, og lettere blive syge.");
+                Console.WriteLine("Når FN måler, om folk får den energi, man har brug for at leve et normalt og aktivt liv. \nDen mængde mad man har brug for, afhænger af alder, køn, vægt og hvor meget aktiv man er. \nNår børn ikke får nok mad, kan de have svært ved at vokse og blive stærke, og lettere blive syge.");
             }
             if (exits.Contains("tavle"))
             {
                 Console.WriteLine("Du står nu ved skolen. Mange børn vil gerne lære, men fattigdommen gør, at nogle må arbejde i stedet.");
                 Console.WriteLine("");
-                Console.WriteLine("Verden over går 124 millioner børn og unge ikke i skole. Enten fordi de er for fattige, bor for langt fra en skole, \ner handicappede eller slet og ret fordi de er piger. Med de nye 2030-mål for verdens udvikling har verdens lande igen sat sig for at få alle børn og unge i skole. \nPersoner, som fuldfører grundskolen og tager en kompetencegivende uddannelse, har langt bedre muligheder for at få en tilværelse med et arbejde, hvor de kan forsørge sig selv og deres familie");
+                Console.WriteLine("Verden over går 124 millioner børn og unge ikke i skole. Enten fordi de er for fattige, bor for langt fra en skole, \ner handicappede eller slet og ret fordi de er piger. Med de nye 2030-mål for verdens udvikling har verdens lande igen \nsat sig for at få alle børn og unge i skole. \nPersoner, som fuldfører grundskolen og tager en kompetencegivende uddannelse, har langt bedre muligheder for at \nfå en tilværelse med et arbejde, hvor de kan forsørge sig selv og deres familie");
             }
              if (exits.Contains("depot"))
             {
                 Console.WriteLine("Du er nu på hospitalet. Her kæmper lægerne med sygdomme, der bliver værre, når folk ikke får nok mad eller rent vand.");
                 Console.WriteLine("");
-                Console.WriteLine("Målet indebærer at sikre, at alle mænd og kvinder, især fattige og sårbare, har adgang til basale tjenester, universel adgang til det basale inden for husholdninger. FN definerer basale tjenester som leveringssystemer til offentlig service som imødekommer menneskelige hygiejnefaciliteter, rene brændstoffer og teknologi, sundhedsvæsen, uddannelse og informationstjenester");
+                Console.WriteLine("Målet indebærer at sikre, at alle mænd og kvinder, især fattige og sårbare, har adgang til basale tjenester, \nuniversel adgang til det basale inden for husholdninger. FN definerer basale tjenester som leveringssystemer til \noffentlig service som imødekommer menneskelige hygiejnefaciliteter, rene brændstoffer og teknologi, sundhedsvæsen, \nuddannelse og informationstjenester");
             }
               if (exits.Contains("mødelokale"))
             {
                 Console.WriteLine("Du er nu i landsbyens bank. Her forsøger folk at låne penge til at starte små butikker eller købe mad, men renterne kan være høje, og mange bliver afvist. ");
                 Console.WriteLine("");
-                Console.WriteLine("Mikrolån er en type af forbrugslån, som ofte har en mindre størrelse. Mikrokredit blev sat på dagsordenen i Mexico af Ela Bhatt fra SEWA i Indien, og andre fremtrædende kvinder rundt omkring i verden. I dag har de fleste ikke-statslige organisationer mikrokredit på deres program med støtte fra bilaterale og multilaterale donorer fra den rige verden. ");
+                Console.WriteLine("Mikrolån er en type af forbrugslån, som ofte har en mindre størrelse. Mikrokredit blev sat på dagsordenen i \nMexico af Ela Bhatt fra SEWA i Indien, og andre fremtrædende kvinder rundt omkring i verden. \nI dag har de fleste ikke-statslige organisationer mikrokredit på deres program med støtte fra bilaterale og \nmultilaterale donorer fra den vestlige verden. ");
             }
             if (exits.Contains("kontor"))
             {
                 Console.WriteLine("Du er nu på rådhuset. Her træffer de beslutninger, der påvirker hele landsbyen.");
                 Console.WriteLine("");
-                Console.WriteLine("Kønsdiskrimination har store konsekvenser for et lands sociale og økonomiske udvikling. Når kvinder bliver diskrimineret på arbejdsmarkedet, mister samfundet en del ting, såsom, innovation, arbejdskraft, indkomst og vigtige kvindelige rollemodeller. I et samfund hvor kvinder bliver diskrimineret bliver der lyttet mindre til kvinders perspektiver når det kommer til at træffe politiske beslutninger. ");
+                Console.WriteLine("Kønsdiskrimination har store konsekvenser for et lands sociale og økonomiske udvikling. Når kvinder bliver diskrimineret\npå arbejdsmarkedet, mister samfundet en del ting, såsom, innovation, arbejdskraft, indkomst og vigtige kvindelige \nrollemodeller. I et samfund hvor kvinder bliver diskrimineret bliver der lyttet mindre til kvinders perspektiver \nnår det kommer til at træffe politiske beslutninger. ");
             }
             if (exits.Contains("cellen"))
             {
                 Console.WriteLine("Du er nu på politistationen. Politiet prøver at skabe sikkerhed, men manglende ressourcer og uretfærdighed kan gøre det svært. ");
                 Console.WriteLine("");
-                Console.WriteLine("Befolkning dækket af sociale beskyttelsessystemer. SDG indikatoren er en indikator hvor stor del af befolkning der er dækket af sociale beskyttelsessystemer, herunder efter køn, kendetegn børn, arbejdsløse, ældre, personer med handicap, gravide kvinder, nyfødte, osv. Indikatoren måler andelen af befolkningen, der effektivt er omfattet af et socialt beskyttelsessystem. Delmål inden under verdens målet:SDG-målet er at implementere nationalt passende sociale beskyttelsessystemer og foranstaltninger for alle, og i 2030 opnå en betydelig dækning af de fattige og de sårbare. ");
+                Console.WriteLine("Befolkning dækket af sociale beskyttelsessystemer. SDG indikatoren er en indikator hvor stor del af befolkning der er \ndækket af sociale beskyttelsessystemer, herunder efter køn, kendetegn børn, arbejdsløse, ældre, personer med handicap, \ngravide kvinder, nyfødte, osv. Indikatoren måler andelen af befolkningen, der effektivt er omfattet af et \nsocialt beskyttelsessystem. Delmål inden under verdens målet:SDG-målet er at implementere nationalt passende \nsociale beskyttelsessystemer og foranstaltninger for alle, og i 2030 opnå en betydelig dækning af de fattige og \nde sårbare. ");
             }
 
         }
