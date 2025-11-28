@@ -2,9 +2,7 @@ using System.Diagnostics.Contracts;
 
 
 class Questions
-{
-    public int Order;
-    public string Text;
+{    public string Text;
     public string[] Answers;
     public int CorrectAnswerIndex;
 
