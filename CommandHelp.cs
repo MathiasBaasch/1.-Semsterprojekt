@@ -8,7 +8,7 @@ class CommandHelp : BaseCommand, ICommand
     public CommandHelp(Registry registry)
     {
         this.registry = registry;
-        this.description = "Viser hjælpe menuen";
+        this.description = "Viser hjÃ¦lpe menuen";
     }
 
     public void Execute(Context context, string command, string[] parameters)
