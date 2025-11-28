@@ -18,9 +18,6 @@ class Questions
         QuestionNumber = questionNumber;
 
     }
-    /// </summary>
-    /// <param name="index"></param>
-    /// <returns></returns>
     public bool CheckAnswers(int index)
     {
         return index == CorrectAnswerIndex;
