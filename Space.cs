@@ -154,11 +154,11 @@ class Space : Path
 
     public void checkIfDone()
     {
-        Console.WriteLine("Du har nu været igennem " + anwseredquestions + " spørgsmål ud af " + rumIalt);
+        Console.WriteLine("\nDu har nu været igennem " + anwseredquestions + " spørgsmål ud af " + rumIalt);
 
         if (anwseredquestions == 17)
         {
-            Console.WriteLine("Spillet er nu færdigt, din landsby endte med en sult på " + Levels.hunger + "% og en fattig dom på " + Levels.poverty + "%");
+            Console.WriteLine("Spillet er nu færdigt, din landsby endte med en sult på " + Levels.hunger + "% og en fattigdom på " + Levels.poverty + "%");
             Environment.Exit(0);
         }
     }
@@ -191,8 +191,12 @@ class Space : Path
                 Levels.DecreasePoverty(1);
 
                 Console.ForegroundColor = ConsoleColor.White;
-                Console.WriteLine("fattigdom og sult er faldet!!!");
-                Console.ResetColor();
+                Console.WriteLine("\nfattigdom og sult er faldet!!!");
+
+                if (Levels.hunger <= 20)
+                    Console.WriteLine("Dit folk er mætte og fulde af energi. Du kan høre latter mellem hytterne, og du ser børn løbe rundt og lege.\nLandsbyen begynder endelig at føle en form for tryghed igen.\n");
+                if (Levels.poverty <= 20)
+                    Console.WriteLine("Velstanden spirer i landet igen. Folk har råd til mad, enkle fornødenheder og et trygt sted at sove. \nDer begynder at komme liv og glæde tilbage i gaderne, og landsbyen blomstrer stille og roligt.");
 
                 if (Levels.hunger < 10 && Levels.poverty < 10)
                 {
@@ -202,33 +206,30 @@ class Space : Path
             else
             {
                 Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine($"Forkert svar!. Det korrekte svar var {q.CorrectAnswerIndex + 1}");
+                Console.Write("\nForkert svar!");
+                Console.ForegroundColor = ConsoleColor.White;
+                Console.Write($" Det korrekte svar var {q.CorrectAnswerIndex + 1}. ");
                 Levels.IncreaseHunger(1);
                 Levels.IncreasePoverty(1);
                 FejlBesked(q.QuestionNumber);
 
 
                 Console.ForegroundColor = ConsoleColor.White;
-                Console.WriteLine("fattigdom og sult er steget!!!");
-                Console.ResetColor();
+                Console.WriteLine("\nfattigdom og sult er steget!!!");
 
                 if (Levels.hunger >= 80)
-                    Console.WriteLine("Dit folk er ramt af alvorlig sult. Øjnene er matte, kræfterne svinder, og du kan mærke panikken brede sig i landsbyen. Hvis du ikke handler snart, vil flere begynde at falde om. Find mad, før det er for sent!");
-                else if (Levels.hunger <= 20)
-                    Console.WriteLine("Dit folk er mætte og fulde af energi. Du kan høre latter mellem hytterne, og du ser børn løbe rundt og lege. Landsbyen begynder endelig at føle en form for tryghed igen.");
-
+                    Console.WriteLine("Dit folk er ramt af alvorlig sult. Øjnene er matte, kræfterne svinder, og du kan mærke panikken brede sig i landsbyen.\nHvis du ikke handler snart, vil flere begynde at falde om. Find mad, før det er for sent!");
+                
                 if (Levels.poverty >= 80)
-                    Console.WriteLine("Fattigdommen er ved at rive landet fra hinanden. Husene forfalder, markerne ligger øde, og folk begynder at miste håbet. Nød og desperation ses i alles øjne. Hvis du ikke ændrer kurs hurtigt, vil samfundet styrte helt sammen.");
-                else if (Levels.poverty <= 20)
-                    Console.WriteLine("Velstanden spirer i landet igen. Folk har råd til mad, enkle fornødenheder og et trygt sted at sove. Der begynder at komme liv og glæde tilbage i gaderne, og landsbyen blomstrer stille og roligt.");
+                    Console.WriteLine("Fattigdommen er ved at rive landet fra hinanden. Husene forfalder, markerne ligger øde, og folk begynder at miste håbet.\nNød og desperation ses i alles øjne. Hvis du ikke ændrer kurs hurtigt, vil samfundet styrte helt sammen.");
+               
                 if (Levels.hunger > 99 && Levels.poverty > 99)
                 {
-                    Console.WriteLine("Fattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og er meget tæt på at dø!");
-                    checkIfDone();
+                    Console.WriteLine("\nFattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og er meget tæt på at dø!");
                 }
             }
             Console.ForegroundColor = ConsoleColor.White;
-            Console.WriteLine("Sulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty + "%");
+            Console.WriteLine("\nSulten er nu: " + Levels.hunger + "% og fattigdommen er nu på: " + Levels.poverty + "%");
             questionsleft--;
             anwseredquestions++;
             checkIfDone();
@@ -251,71 +252,71 @@ class Space : Path
 
         if (questionNumber == 1)
         {
-            Console.WriteLine("Den internationale fattigdomsgrænse er 2.15 dollars om dagen, hvilket er 15 kroner om dagen");
+            Console.WriteLine("\nDen internationale fattigdomsgrænse er 2.15 dollars om dagen \nhvilket er 15 kroner om dagen");
         }
         else if (questionNumber == 2)
         {
-            Console.WriteLine("Hvis man giver bedre adgang til uddanelse giver de bedre jobmuligheder som fører til højere lønninger");
+            Console.WriteLine("\nHvis man giver bedre adgang til uddanelse giver de bedre jobmuligheder som fører til højere lønninger");
         }
         else if (questionNumber == 3)
         {
-            Console.WriteLine("Der er nok mad i verden, hvis man fordeler det rigtigt. F.eks smider vi ofte god mad ud i Danmark mens andre slet ikke har mad");
+            Console.WriteLine("\nDer er nok mad i verden, hvis man fordeler det rigtigt. F.eks smider vi ofte god mad ud i Danmark, \nmens andre slet ikke har mad");
         }
         else if (questionNumber == 4)
         {
-            Console.WriteLine("Hvis madpriserne stiger, har fattig familier endnu sværre ved at få råd til \nnok mad. Det betyder ofte, at de må springe måltider over, undlade skolegang eller spare på sundhed.");
+            Console.WriteLine("\nHvis madpriserne stiger, har fattig familier endnu sværre ved at få råd til \nnok mad. Det betyder ofte, at de må springe måltider over, undlade skolegang eller spare på sundhed.");
         }
         else if (questionNumber == 5)
         {
-            Console.WriteLine("Danmark har et omfattende velfærdssystem med kontanthjælp, boligstøtte, \ngratis sundhedsvæsen og gratis uddannelse, som beskytter borgere mod ekstrem fattigdom.");
+            Console.WriteLine("\nDanmark har et omfattende velfærdssystem med kontanthjælp, boligstøtte, \ngratis sundhedsvæsen og gratis uddannelse, som beskytter borgere mod ekstrem fattigdom.");
         }
         else if (questionNumber == 6)
         {
-            Console.WriteLine("Børnearbejde holder børn væk fra skole, skader deres helbred og\n fastholder familier i fattigdom, fordi børnene ikke får uddannelse til bedre job som voksne.");
+            Console.WriteLine("\nBørnearbejde holder børn væk fra skole, skader deres helbred og\n fastholder familier i fattigdom, fordi børnene ikke får uddannelse til bedre job som voksne.");
         }
         else if (questionNumber == 7)
         {
-            Console.WriteLine("Bedre opbevaring, transport og planlægning i hele fødevarekæden, især i fattige lande, hvor maden tit går til spilde før den når frem til forbrugerne.");
+            Console.WriteLine("\nBedre opbevaring, transport og planlægning i hele fødevarekæden, især i fattige lande, hvor maden tit går til spilde \nfør den når frem til forbrugerne.");
         }
         else if (questionNumber == 8)
         {
-            Console.WriteLine("Forældre får ofte flere børn som en “sikkerhed”, fordi nogle risikerer at dø. Det gør familierne endnu fattigere, da ressourcerne skal deles mellem flere.");
+            Console.WriteLine("\nForældre får ofte flere børn som en “sikkerhed”, fordi nogle risikerer at dø. \nDet gør familierne endnu fattigere, da ressourcerne skal deles mellem flere.");
         }
         else if (questionNumber == 9)
         {
-            Console.WriteLine("Danmark har et omfattende velfærdssystem med kontanthjælp, boligstøtte, gratis sundhedsvæsen og gratis uddannelse, som beskytter borgere mod ekstrem fattigdom.");
+            Console.WriteLine("\nDanmark har et omfattende velfærdssystem med kontanthjælp, boligstøtte, gratis sundhedsvæsen og gratis uddannelse, \nsom beskytter borgere mod ekstrem fattigdom.");
         }
         else if (questionNumber == 10)
         {
-            Console.WriteLine("Børnearbejde holder børn væk fra skole, skader deres helbred og fastholder familier i fattigdom, fordi børnene ikke får uddannelse til bedre job som voksne.");
+            Console.WriteLine("\nBørnearbejde holder børn væk fra skole, skader deres helbred og fastholder familier i fattigdom, \nfordi børnene ikke får uddannelse til bedre job som voksne.");
         }
         else if (questionNumber == 11)
         {
-            Console.WriteLine("Uden rent vand bliver folk ofte syge, kan ikke arbejde eller gå i skole, og familier bruger mange penge på behandling. Rent vand giver sundhed og tid til arbejde og uddannelse.");
+            Console.WriteLine("\nUden rent vand bliver folk ofte syge, kan ikke arbejde eller gå i skole, og familier bruger mange penge på behandling. \nRent vand giver sundhed og tid til arbejde og uddannelse.");
         }
         else if (questionNumber == 12)
         {
-            Console.WriteLine("Når kvinder ikke kan arbejde, mister familier en vigtig indkomst. Det gør samfundet fattigere, fordi halvdelen af befolkningens talent og arbejdskraft ikke bliver brugt.");
+            Console.WriteLine("\nNår kvinder ikke kan arbejde, mister familier en vigtig indkomst. Det gør samfundet fattigere, \nfordi halvdelen af befolkningens talent og arbejdskraft ikke bliver brugt.");
         }
         else if (questionNumber == 13)
         {
-            Console.WriteLine("Mikrolån skal hjælpe fattige mennesker med at starte små virksomheder, købe dyr, frø eller værktøj, så det kan tjene penge og forbedre deres livsvilkår.");
+            Console.WriteLine("\nMikrolån skal hjælpe fattige mennesker med at starte små virksomheder, købe dyr, frø eller værktøj, \nså det kan tjene penge og forbedre deres livsvilkår.");
         }
         else if (questionNumber == 14)
         {
-            Console.WriteLine("Når kvinder ikke er repræsenteret i politik, bliver lovgivningen mindre retfærdig. Samfundet går glip af vigtig viden og erfaring, og beslutningerne bliver mindre effektive.");
+            Console.WriteLine("\nNår kvinder ikke er repræsenteret i politik, bliver lovgivningen mindre retfærdig. \nSamfundet går glip af vigtig viden og erfaring, og beslutningerne bliver mindre effektive.");
         }
         else if (questionNumber == 15)
         {
-            Console.WriteLine("Når kvinder bliver underbetalt, tjener familierne samlet mindre. Det gør det sværere at betale for mad, skolegang og sundhed, og det fastholder både kvinder og deres børn i fattigdom.");
+            Console.WriteLine("\nNår kvinder bliver underbetalt, tjener familierne samlet mindre. Det gør det sværere at betale for mad, skolegang og \nsundhed, og det fastholder både kvinder og deres børn i fattigdom.");
         }
         else if (questionNumber == 16)
         {
-            Console.WriteLine("Når folk er pressede økonomisk, kan det begå småtyverier af nødvendige varer som mad, medicin eller hygiejneprodukter.");
+            Console.WriteLine("\nNår folk er pressede økonomisk, kan det begå småtyverier af nødvendige varer som mad, medicin eller hygiejneprodukter.");
         }
         else if (questionNumber == 17)
         {
-            Console.WriteLine("Unge i fattige områder kan mangle fritidsaktiviteter, støtte og muligheder. Derfor kan kriminalitet virke som en vej til fællesskab, spænding eller penge.");
+            Console.WriteLine("\nUnge i fattige områder kan mangle fritidsaktiviteter, støtte og muligheder. \nDerfor kan kriminalitet virke som en vej til fællesskab, spænding eller penge.");
         }
     }
 }
