@@ -2,9 +2,7 @@ using System.Diagnostics.Contracts;
 
 
 class Questions
-{
-    public int Order;
-    public string Text;
+{    public string Text;
     public string[] Answers;
     public int CorrectAnswerIndex;
 
@@ -18,9 +16,6 @@ class Questions
         QuestionNumber = questionNumber;
 
     }
-    /// </summary>
-    /// <param name="index"></param>
-    /// <returns></returns>
     public bool CheckAnswers(int index)
     {
         return index == CorrectAnswerIndex;
