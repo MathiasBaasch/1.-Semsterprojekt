@@ -118,6 +118,30 @@ class Space : Path
                 Console.WriteLine("");
                 Console.WriteLine("Verden over går 124 millioner børn og unge ikke i skole. Enten fordi de er for fattige, bor for langt fra en skole, er handicappede eller slet og ret fordi de er piger. \nMed de nye 2030-mål for verdens udvikling har verdens lande igen sat sig for at få alle børn og unge i skole. \nPersoner, som fuldfører grundskolen og tager en kompetencegivende uddannelse, har langt bedre muligheder for at få en tilværelse med et arbejde, hvor de kan forsørge sig selv og deres familie");
             }
+             if (exits.Contains("depot"))
+            {
+                Console.WriteLine("Du er nu på hospitalet. Her kæmper lægerne med sygdomme, der bliver værre, når folk ikke får nok mad eller rent vand.");
+                Console.WriteLine("");
+                Console.WriteLine("Målet indebærer at sikre, at alle mænd og kvinder, især fattige og sårbare, har adgang til basale tjenester, universel adgang til det basale inden for husholdninger. FN definerer basale tjenester som leveringssystemer til offentlig service som imødekommer menneskelige hygiejnefaciliteter, rene brændstoffer og teknologi, sundhedsvæsen, uddannelse og informationstjenester");
+            }
+              if (exits.Contains("mødelokale"))
+            {
+                Console.WriteLine("Du er nu i landsbyens bank. Her forsøger folk at låne penge til at starte små butikker eller købe mad, men renterne kan være høje, og mange bliver afvist. ");
+                Console.WriteLine("");
+                Console.WriteLine("Mikrolån er en type af forbrugslån, som ofte har en mindre størrelse. Mikrokredit blev sat på dagsordenen i Mexico af Ela Bhatt fra SEWA i Indien, og andre fremtrædende kvinder rundt omkring i verden. I dag har de fleste ikke-statslige organisationer mikrokredit på deres program med støtte fra bilaterale og multilaterale donorer fra den rige verden. ");
+            }
+            if (exits.Contains("kontor"))
+            {
+                Console.WriteLine("Du er nu på rådhuset. Her træffer de beslutninger, der påvirker hele landsbyen.");
+                Console.WriteLine("");
+                Console.WriteLine("Kønsdiskrimination har store konsekvenser for et lands sociale og økonomiske udvikling. Når kvinder bliver diskrimineret på arbejdsmarkedet, mister samfundet en del ting, såsom, innovation, arbejdskraft, indkomst og vigtige kvindelige rollemodeller. I et samfund hvor kvinder bliver diskrimineret bliver der lyttet mindre til kvinders perspektiver når det kommer til at træffe politiske beslutninger. ");
+            }
+            if (exits.Contains("cellen"))
+            {
+                Console.WriteLine("Du er nu på politistationen. Politiet prøver at skabe sikkerhed, men manglende ressourcer og uretfærdighed kan gøre det svært. ");
+                Console.WriteLine("");
+                Console.WriteLine("Befolkning dækket af sociale beskyttelsessystemer. SDG indikatoren er en indikator hvor stor del af befolkning der er dækket af sociale beskyttelsessystemer, herunder efter køn, kendetegn børn, arbejdsløse, ældre, personer med handicap, gravide kvinder, nyfødte, osv. Indikatoren måler andelen af befolkningen, der effektivt er omfattet af et socialt beskyttelsessystem. Delmål inden under verdens målet:SDG-målet er at implementere nationalt passende sociale beskyttelsessystemer og foranstaltninger for alle, og i 2030 opnå en betydelig dækning af de fattige og de sårbare. ");
+            }
 
         }
         else
