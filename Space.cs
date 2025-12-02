@@ -263,7 +263,7 @@ class Space : Path
 
         if (questionNumber == 1)
         {
-            Console.WriteLine("\nDen internationale fattigdomsgrænse er 2.15 dollars om dagen \nhvilket er 15 kroner om dagen");
+            Console.WriteLine("\nDen internationale fattigdomsgrænse er 2 dollars om dagen \nhvilket er 15 kroner om dagen");
         }
         else if (questionNumber == 2)
         {
