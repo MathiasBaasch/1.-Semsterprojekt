@@ -28,15 +28,8 @@ class Context
         {
 
             current = next;
-
-            if (current.GetName().Trim().ToLower() != "vurdering")
-            {
-                current.Welcome();
-            }
-            else
-            {
-                done = true; // afslutter spillet
-            }
+            current.Welcome();
+            
         }
     }
 

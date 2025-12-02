@@ -55,7 +55,7 @@ class Game
         Console.ForegroundColor = ConsoleColor.Green;
         Console.Write("\nSkriv dit navn: ");
         Player.playername = Console.ReadLine();
-        Console.WriteLine("\nGoddag " + Player.playername + "\nFor at bevæge dig rundt i landsbyen skal du skrive \"go\" efterfulgt af det sted du gerne vil hen." + "\nFor eksempel: \"go door\" " + "\nFor at afslutte spillet kan du skrive \"exit\"" + "\nTryk [Enter] for at begynde");
+        Console.WriteLine("\nGoddag " + Player.playername + "\nFor at bevæge dig rundt i landsbyen skal du skrive \"go\" efterfulgt af det sted du gerne vil hen." + "\nFor eksempel: \"go sidevejen\" " + "\nFor at afslutte spillet kan du skrive \"exit\"" + "\nTryk [Enter] for at begynde");
 
         Console.ReadLine();
         Console.Clear();
