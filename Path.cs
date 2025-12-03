@@ -34,7 +34,7 @@ class Path
         {
             invalidGo = true;
             //retningen findes ikke, s� brugeren for besked og returner den nuv�rende v�rdi s� spilleren ikke kan komme videre  
-            Console.WriteLine("Jeg forstår ikke hvad du mener, skriv go (sted) f.eks: go door");
+            Console.WriteLine("Jeg forstår ikke hvad du mener, skriv go (sted) f.eks: go sidevejen");
             return this;
         }
     }
