@@ -23,56 +23,110 @@ class Game
     {
         Console.Clear();
         Console.ForegroundColor = ConsoleColor.DarkCyan;
-        Console.WriteLine(@"
-    ==========================================
-                   VELKOMMEN TIL 
-        læringsspillet om sult fattigdom
-    ==========================================
-    ");
+
+        //ascii art
+        Text.CenterText("==========================================\n");
+        Text.CenterText("VELKOMMEN TIL\n");
+        Text.CenterText("Landsbyens vogter\n");
+        Text.CenterText("==========================================\n\n\n");
+        Console.ResetColor();
+
+        Text.CenterText("   \\_/      .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'\n");
+        Text.CenterText("-=(_)=-  /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||\n");
+        Text.CenterText("  / \\   //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|\n");
+        Text.CenterText("       //  \\\\ //  \\\\ //  \\\\ //  \\\\ //  \\\\ //  \\\\ //  \\\\ //  \\\\ //  \\\\ //  \\\\ //  \\\\ //  \\\\\n");
+        Text.CenterText("      //    \\^/    \\^/    \\^/    \\^/    \\^/    \\^/    \\^/    \\^/    \\^/    \\^/    \\^/    \\\\\n");
+        Text.CenterText("      |[]  []|[]  []|[]  []|[]  []|[]  []|[]  []|[]  []|[]  []|[]  []|[]  []|[]  []|[]  []|\n");
+        Text.CenterText("      &|  ||  %  ||  |  ||  |  ||  %  ||  |  ||  |  ||  %  ||  |  ||  |  ||  %  ||  |  ||  |&\n");
+        Text.CenterText("     &%&--==-&%-==--%&-==-%&%--==-%-==--%&-==--%&%&--==-&%-==--%&-==-%&%--==-%-==--%&-==--%&\n\n\n");
 
         string inputKontinent;
 
+        Text.CenterText("Vælg et kontinent:\n");
+        Text.CenterText("- Afrika\n");
+        Text.CenterText("- Asien \n");
+
         while (true)
         {
-            Console.WriteLine("Vælg et kontinent:" + "\n" + "- Afrika" + "\n" + "- Asien");
-            inputKontinent = Console.ReadLine().Trim().ToLower(); //Trim sletter mellemrum, toLower ændre alle karakterer til småt
+            inputKontinent = Text.CenteredReadLine().Trim().ToLower(); //Trim sletter mellemrum, toLower ændre alle karakterer til småt
             if (inputKontinent == "afrika" || inputKontinent == "asien")
             {
                 break;
             }
             else
             {
-                Console.WriteLine("Du skal Vælge mellem Afrika eller Asien");
+                Text.CenterText("Du skal Vælge mellem Afrika eller Asien\n");
             }
-
         }
         string valgtKontinent = char.ToUpper(inputKontinent[0]) + inputKontinent.Substring(1); //ændre første bogstav til stort
 
-        Console.WriteLine("\nDu er netop ankommet til en lille landsby i " + valgtKontinent + " hvor ressourcerne er få. \r\n    Der er ikke meget mad og mange kæmper hver dag for at overleve.\r\n    De lokale udnævner dig som deres leder, og det er nu dit ansvar at redde landsbyen.\r\n    Træf dine beslutninger varsomt. Når ressourcerne er få, er det alt afgørende at du træffer den rigtige beslutning. \r\n\r\n    Dit mål er at bekæmpe fattigdom og sult ved at træffe de rigtige beslutninger.");
-        /// Welcome introduction to player 
-        /// Here we can implementation of sturcture of learing game.
+        Console.Clear();
 
-        Console.ForegroundColor = ConsoleColor.Green;
+        //ascii art 
+        if (inputKontinent == "afrika")
+        {
+            Console.WriteLine(@"
+    ..::-== -.
+   .=######*=:.:-:....                        
+ .. =################*-                        
+.-###################-.                   ,---.          _,---.               .=-.-.,--.-.,-.    ,---.         
+.=###################*-.                .--.'  \      .-`.' ,  \  .-.,.---.  /==/_ /==/- |\  \ .--.'  \           
+.+####################*=.               \==\-/\ \    /==/_  _.-' /==/  `   \|==|, ||==|_ `/_ / \==\-/\ \          
+.:+#####################+==:.           /==/-|_\ |  /==/-  '..-.|==|-, .=., |==|  ||==| ,   /  /==/-|_\ | 
+ ..-++==-= +*##############+.           \==\,   - \ |==|_ ,    /|==|   '='  /==|- ||==|-  .|   \==\,   - \ 
+          .-############+:.             /==/ -   ,| |==|   .--' |==|- ,   .'|==| ,||==| _ , \  /==/ -   ,| 
+          .:+#########*-.              /==/-  /\ - \|==|-  |    |==|_  . ,'.|==|- |/==/  '\  |/==/-  /\ - \
+           -*########*-                \==\ _.\=\.-'/==/   \    /==/  /\ ,  )==/. /\==\ /\=\.'\==\ _.\=\.-' 
+           -*#########=..-:             `--`        `--`---'    `--`-`--`--'`--`-`  `--`       `--`         
+          .-########*-.:+*:
+           .=#######-. -*-.
+           .-######=.  ...
+            .-###*=.
+             .--:.");
+        }
+        else if (inputKontinent == "asien")
+        {
+            Console.WriteLine(@"
+                %%%###%                  #
+           #%##%%#########  #% %%%#     ####
+          %#################################%##
+            #################################%   #
+  %#%###%#%# ################################   #%
+  %#%######% %###########################%##%  ###               __        ________  __     _______  _____  ___
+     ###################################%  ##%%#%               /""""\      /""       )|"" \   /""     ""|(\""   \|""  \
+     %###################################%                     /    \    (:   \___/ ||  | (: ______)|.\\   \    |
+      %#####% ##########################%  %                  /' /\  \    \___  \   |:  |  \/    |  |: \.   \\  |
+       ########%   ##%#####%########%#% %                    //  __'  \    __/  \\  |.  |  // ___)_ |.  \    \. |
+        %#####%      ####%    ####%%%   %%                  /   /  \\  \  /"" \   :) /\  |\(:      ""||    \    \ |
+         %%%         ####    # ######   %%%                (___/    \___)(_______/ (__\_|_)\_______) \___|\____\)
+                      ##%      %% #    % %%%
+                              ##%# # %%#
+                               %### ###%#% #%###
+                                 %##  # %#    ###%
+                                      %%%%%");
+        }
+
+        //Spilleren bliver introduceret til spillet 
+        Console.WriteLine("\n\nDu er netop ankommet til en lille landsby i " + valgtKontinent + " hvor ressourcerne er få.\nDer er ikke meget mad og mange kæmper hver dag for at overleve.\nDe lokale udnævner dig som deres leder, og det er nu dit ansvar at redde landsbyen.\nTræf dine beslutninger varsomt. Når ressourcerne er få, er det alt afgørende at du træffer den rigtige beslutning.\nDit mål er at bekæmpe fattigdom og sult ved at træffe de rigtige beslutninger.");
+        Console.ForegroundColor = ConsoleColor.DarkCyan;
         Console.Write("\nSkriv dit navn: ");
+        Console.ForegroundColor = ConsoleColor.White;
         Player.playername = Console.ReadLine();
-        Console.WriteLine("\nGoddag " + Player.playername + "\nFor at bevæge dig rundt i landsbyen skal du skrive \"go\" efterfulgt af det sted du gerne vil hen." + "\nFor eksempel: \"go door\" " + "\nFor at afslutte spillet kan du skrive \"exit\"" + "\nTryk [Enter] for at begynde");
-
+        Console.WriteLine("\nGoddag " + Player.playername + "\nFor at bevæge dig rundt i landsbyen skal du skrive \"go\" efterfulgt af det sted du gerne vil hen." + "\nFor eksempel: \"go hjørnet\"" + "\nHvis du får brug for hjælp kan du skrive \"help\"" + "\nFor at afslutte spillet kan du skrive \"exit\"" + "\nTryk [Enter] for at begynde");
         Console.ReadLine();
         Console.Clear();
     }
 
-
     static void Main(string[] args)
     {
-        
-   if (OperatingSystem.IsWindows())
-{
-    Console.SetWindowSize(120, 35);
-    Console.SetBufferSize(120, 35);
-}
 
+        if (OperatingSystem.IsWindows())
+        {
+            Console.SetWindowSize(120, 35);
+            Console.SetBufferSize(120, 35);
+        }
 
-        Console.Title = "Spil om sult";
+        Console.Title = "Landsbyens vogter";
 
         /// Linked to Showtitelscreen.
         Showtitelscreen();
@@ -88,6 +142,5 @@ class Game
                 registry.Dispatch(line);
             }
         }
-        Console.WriteLine("\nSpillet er slut...\nDit land endte med en fattigdom på " + Levels.poverty + "% og en sult på " + Levels.hunger + "%");
     }
 }
