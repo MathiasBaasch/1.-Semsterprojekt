@@ -1,4 +1,6 @@
-# World of Zuul
+# Landsbyens Vogter
+# Semesterprojekt 2025, "Udvikling af Softwareprogrammer"
+
 
 🗁 Projektbeskrivelse 
 
