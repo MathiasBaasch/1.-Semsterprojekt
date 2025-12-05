@@ -16,10 +16,7 @@ class Game
         registry.Register("help", new CommandHelp(registry));
     }
 
-    /// <summary>
-    /// Separat titel screen til velkomst af til spilet.   
-    /// </summary>
-    private static void Showtitelscreen()
+    private static void Showtitelscreen() //Method used for showing the title screen where the game starts
     {
         Console.Clear();
         Console.ForegroundColor = ConsoleColor.DarkCyan;
@@ -30,7 +27,6 @@ class Game
         Text.CenterText("Landsbyens vogter\n");
         Text.CenterText("==========================================\n\n\n");
         Console.ResetColor();
-
         Text.CenterText("   \\_/      .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'\n");
         Text.CenterText("-=(_)=-  /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||\n");
         Text.CenterText("  / \\   //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|  //\\\\|\n");
@@ -48,8 +44,8 @@ class Game
 
         while (true)
         {
-            inputKontinent = Text.CenteredReadLine().Trim().ToLower(); //Trim sletter mellemrum, toLower ændre alle karakterer til småt
-            if (inputKontinent == "afrika" || inputKontinent == "asien")
+            inputKontinent = Text.CenteredReadLine().Trim().ToLower(); //Trim deletes spaces, ToLower changes all characters to small. This is done so the input is not case sensitive 
+            if (inputKontinent == "afrika" || inputKontinent == "asien") //Checks which continent the player has picked 
             {
                 break;
             }
@@ -58,7 +54,7 @@ class Game
                 Text.CenterText("Du skal Vælge mellem Afrika eller Asien\n");
             }
         }
-        string valgtKontinent = char.ToUpper(inputKontinent[0]) + inputKontinent.Substring(1); //ændre første bogstav til stort
+        string valgtKontinent = char.ToUpper(inputKontinent[0]) + inputKontinent.Substring(1); //Changes the first letter to capital
 
         Console.Clear();
 
@@ -106,7 +102,7 @@ class Game
                                       %%%%%");
         }
 
-        //Spilleren bliver introduceret til spillet 
+        //Text that introduces the player to the game  
         Console.WriteLine("\n\nDu er netop ankommet til en lille landsby i " + valgtKontinent + " hvor ressourcerne er få.\nDer er ikke meget mad og mange kæmper hver dag for at overleve.\nDe lokale udnævner dig som deres leder, og det er nu dit ansvar at redde landsbyen.\nTræf dine beslutninger varsomt. Når ressourcerne er få, er det alt afgørende at du træffer den rigtige beslutning.\nDit mål er at bekæmpe fattigdom og sult ved at træffe de rigtige beslutninger.");
         Console.ForegroundColor = ConsoleColor.DarkCyan;
         Console.Write("\nSkriv dit navn: ");
@@ -120,7 +116,7 @@ class Game
     static void Main(string[] args)
     {
 
-        if (OperatingSystem.IsWindows())
+        if (OperatingSystem.IsWindows()) //Sets the window size to a fixed size
         {
             Console.SetWindowSize(120, 35);
             Console.SetBufferSize(120, 35);
