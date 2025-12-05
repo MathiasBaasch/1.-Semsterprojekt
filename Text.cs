@@ -1,4 +1,4 @@
-﻿//text class is used to store metodes used for writing to the console
+﻿//text class is used to store methods used for writing to the console
 public class Text
 {
     public static void CenterText(string text)
