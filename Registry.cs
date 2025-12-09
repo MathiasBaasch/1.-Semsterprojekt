@@ -1,6 +1,5 @@
 /* Command registry
  */
-
 class Registry
 {
     Context context;

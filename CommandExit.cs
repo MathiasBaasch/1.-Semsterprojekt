@@ -13,3 +13,5 @@ class CommandExit : BaseCommand, ICommand
         description = "Stopper spillet";
     }
 }
+
+

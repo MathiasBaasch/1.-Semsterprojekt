@@ -25,3 +25,4 @@ class Levels
     //Fattigdomds parameter
     //Sult parameter
 }
+

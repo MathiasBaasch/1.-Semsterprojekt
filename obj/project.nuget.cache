@@ -1,13 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "RZYnqYBdLJ0=",
+  "dgSpecHash": "6u4tN4aODxC7rBcpCQzGGMcdCTmZs0cJOd2D2r0QNsZzzJJ5arrjhE5pVU5OOFueqqpivxY1k6dw1Br6ypTKyw==",
   "success": true,
-  "projectFilePath": "\\\\wsl.localhost\\Ubuntu\\home\\vikne\\semesterprojekt1\\cs.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\vikne\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.20\\microsoft.netcore.app.ref.8.0.20.nupkg.sha512",
-    "C:\\Users\\vikne\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.20\\microsoft.windowsdesktop.app.ref.8.0.20.nupkg.sha512",
-    "C:\\Users\\vikne\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.20\\microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512",
-    "C:\\Users\\vikne\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.20\\microsoft.netcore.app.host.win-x64.8.0.20.nupkg.sha512"
-  ],
+  "projectFilePath": "/home/vikne/semesterprojekt1/cs.csproj",
+  "expectedPackageFiles": [],
   "logs": []
 }

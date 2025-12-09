@@ -1,6 +1,5 @@
 /* Command for transitioning between spaces
  */
-
 class CommandGo : BaseCommand, ICommand
 {
     public CommandGo()
@@ -18,3 +17,5 @@ class CommandGo : BaseCommand, ICommand
         context.Transition(parameters[0]);
     }
 }
+
+

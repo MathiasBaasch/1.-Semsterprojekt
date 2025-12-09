@@ -1,6 +1,5 @@
 /* Help command
  */
-
 class CommandHelp : BaseCommand, ICommand
 {
     Registry registry;
@@ -33,3 +32,5 @@ class CommandHelp : BaseCommand, ICommand
         }
     }
 }
+
+
