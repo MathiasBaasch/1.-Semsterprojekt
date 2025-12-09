@@ -240,8 +240,12 @@ class Space : Path
 
                 if (Levels.hunger > 99 && Levels.poverty > 99)
                 {
-                    Console.WriteLine("\nFattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og er meget tæt på at dø! \nMen du er ikke færdig med spørgsmålene!" + " du mangler stadig " + questionsleft + " spørgsmål, du bliver nød til at svar rigtig på de sidste spørgsmål, \nhvis folket ikke skal dør."  );
+                    Console.WriteLine("\nFattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og er meget tæt på at dø! \nMen du er ikke færdig med spørgsmålene!" + " du mangler stadig " + questionsleft + " spørgsmål, du bliver nød til at svar rigtig på de sidste spørgsmål, \nhvis befolkning ikke skal dør."  );
                     
+                }
+                if (Levels.hunger > 110 && Levels.poverty > 110)
+                {
+                    Console.WriteLine("\nBREAKING Hungersnød rammer landsbyen hårdt, 3 mio. sultne børn dør. Nødshjælpskonvojer på vej med aid og fødevare");
                 }
             }
             Console.ForegroundColor = ConsoleColor.White;
