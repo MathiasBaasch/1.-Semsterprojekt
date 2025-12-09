@@ -13,14 +13,14 @@ class Space : Path
     {
     }
 
-    public void Welcome()
+    public void Welcome() //Methods that is called everytime the player enters a room
     {
-        if (Path.invalidGo == false)
+        if (Path.invalidGo == false) //Checks if the input the player has entered is valid 
         {
             Console.Clear();
             Console.ForegroundColor = ConsoleColor.White;
             Text.CenterText(Player.playername + ", du er nu ved " + name);
-
+//Block that printes hunger stat in color if the condition is met
             if (Levels.hunger <= 30)
             {
                 Console.Write("\nSult: ");
@@ -41,7 +41,7 @@ class Space : Path
             }
 
             Text.RightAlignText("Mulige veje:");
-
+ //Block that printes poverty stat in color if the condition is met
             if (Levels.poverty <= 30)
             {
                 Console.Write("\nFattigdom: ");
@@ -73,7 +73,7 @@ class Space : Path
                 Console.WriteLine(text);
             }
 
-            //fordeler mellem status og spørgsmål
+              //Divider between the stats and where the questions are asked 
             Console.ForegroundColor = ConsoleColor.DarkCyan;
             int width = Console.WindowWidth;
             string line = new string('-', width);
@@ -91,7 +91,7 @@ class Space : Path
 
     public void AddQuestion(Questions q) => _questions.Add(q);
 
-    private void AskQuestionsIfAny()
+    private void AskQuestionsIfAny() //Method used for checking if the is a question to be asked or infomation text to be printed
     {
         if (_asked || _questions.Count == 0)
         {
@@ -162,7 +162,7 @@ class Space : Path
         }
         else
         {
-            RunQuestions();
+            RunQuestions(); //Calls the method that asks the questions 
             _asked = true;
         }
     }
