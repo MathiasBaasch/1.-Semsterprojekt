@@ -13,6 +13,8 @@ class World
 
 
         // rooms from the main road
+        // Creates intances of the Space  
+
         Space sidevejen = new Space("Sidevejen");
         Space markedsplads = new Space("Markedspladsen");
         Space skole = new Space("Skolen");
@@ -154,7 +156,7 @@ class World
         omklædningsrum.AddEdge("tilbage", politistation);
 
 
-        /// ADded questions, paramters is (Order, QUestion, answers, correct answer, questionNumber)
+        /// ADded questions, paramters is (Question, answers, correct answer, questionNumber)
         hjørnet.AddQuestion(new Questions("Hvad er ekstrem fattigdom?", new[] { "Man lever for under 15 kroner om dagen.", "Man lever for under 50 kroner om dagen." }, 0,1));
         skraldespand.AddQuestion(new Questions("Hvad er en vigtig måde at mindske fattigdom på?", new[] { "Give bedre adgang til uddannelse", "Skære ned på hjælpen til de fattigste" }, 0,2));
         kassen.AddQuestion(new Questions("Hvad er den største grund til, at mange stadig sulter?", new[] { "Der er ikke nok mad i verden", "Mad fordelingen er meget ulige, nogle har for meget, andre har for lidt." }, 1,3));
