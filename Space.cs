@@ -1,7 +1,5 @@
 /* Space class for modeling spaces (rooms, caves, ...)
  */
-
-
 class Space : Path
 {
     
@@ -242,7 +240,8 @@ class Space : Path
 
                 if (Levels.hunger > 99 && Levels.poverty > 99)
                 {
-                    Console.WriteLine("\nFattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og er meget tæt på at dø!");
+                    Console.WriteLine("\nFattigdommen er så høj at ingen har råd til mad, alle i landsbyen sulter og er meget tæt på at dø! \nMen du er ikke færdig med spørgsmålene!" + " du mangler stadig " + questionsleft + " spørgsmål, du bliver nød til at svar rigtig på de sidste spørgsmål, \nhvis folket ikke skal dør."  );
+                    
                 }
             }
             Console.ForegroundColor = ConsoleColor.White;
