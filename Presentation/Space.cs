@@ -256,16 +256,7 @@ class Space : Path
         }
     }
 
-/// <summary>
-/// Reads a suer input from the console and validates that it is an integer
-/// whitin the specified range. 
-/// </summary>
-/// <param name="min"></param>
-/// The minimum allowed value ofr the choice
-/// <param name="max"></param>
-/// The maximum allowed value for the choice.
-/// <returns></returns>
-/// The validated integer entered by the user within the given range.
+/// Reads a user input from the console and validates that it is an integer whitin the specified range. 
     private int ReadChoice(int min, int max)
     {
         while (true)
@@ -278,11 +269,9 @@ class Space : Path
     }
 
 
-/// <summary>
 /// Displays an explanatory message based on the given questions number. 
 /// The method writes a text to the console that provides additional information. 
-/// </summary>
-/// <param name="questionNumber"></param>
+
 /// The number of the question (1 - 17) that determines which message is displayed.
     private void FejlBesked(int questionNumber) 
     {
