@@ -115,6 +115,12 @@ class Game
     {
         Console.Title = "Landsbyens vogter";
 
+        if (OperatingSystem.IsWindows())// sets window size
+        {
+            Console.SetWindowSize(120, 35);
+            Console.SetBufferSize(120, 35);
+        }
+
         /// Linked to Showtitelscreen.
         Showtitelscreen();
         InitRegistry();
