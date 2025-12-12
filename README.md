@@ -13,4 +13,6 @@ Formålet med spillet er at give dig en bedre forståelse af, hvordan fattigdom 
 🎗️ Project group member:
 Kasper Emil Hansen, Mathias Baasch, Hanan Bashir, Asmaa Abdirisaq Jama Isse, Vithushan Sivakumar, Viknesh Vimalarasan.
 
+Vi anbefaler at kører programmet i en linux terminal men spillet kan også køres i windows. For at starte spillet skal du navigere til mappen og skrive "dotnet run"
+
 This repository contains the base engine for a World of Zuul implementation intended for the 1st semester of the [Software Engineering](https://www.sdu.dk/da/uddannelse/bachelor/softwareengineering) and [Softwareteknologi](https://www.sdu.dk/da/uddannelse/ingenioer/softwareteknologi) educations at the [University of Southern Denmark](https://www.sdu.dk).
