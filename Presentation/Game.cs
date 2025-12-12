@@ -20,23 +20,10 @@ class Game
         Console.Clear();
         Console.ForegroundColor = ConsoleColor.DarkCyan;
 
-        int width = Console.WindowWidth;
-        string line = new string('=', width);
-        Console.WriteLine(line + "\n");
-
-        //ascii art
-        Text.CenterText("VELKOMMEN TIL\n\n");
-        Text.CenterText("░██                                      ░██ ░██                                                       ░██    ░██                          ░██                  \n");
-        Text.CenterText("░██                                      ░██ ░██                                                       ░██    ░██                          ░██                   \n");
-        Text.CenterText("     ░██          ░██████   ░████████   ░████████ ░████████  ░██    ░██  ░███████  ░████████   ░███████     ░██    ░██  ░███████   ░████████ ░████████  ░███████  ░██░████\n");
-        Text.CenterText("░██               ░██  ░██    ░██ ░██    ░██ ░██    ░██ ░██    ░██ ░██    ░██ ░██    ░██ ░██           ░██    ░██ ░██    ░██ ░██    ░██    ░██    ░██    ░██ ░███\n");
-        Text.CenterText("░██          ░███████  ░██    ░██ ░██    ░██ ░██    ░██ ░██    ░██ ░█████████ ░██    ░██  ░███████      ░██  ░██  ░██    ░██ ░██    ░██    ░██    ░█████████ ░██\n");
-        Text.CenterText("░██         ░██   ░██  ░██    ░██ ░██   ░███ ░███   ░██ ░██   ░███ ░██        ░██    ░██        ░██      ░██░██   ░██    ░██ ░██   ░███    ░██    ░██        ░██\n");
-        Text.CenterText("░██████████  ░█████░██ ░██    ░██  ░█████░██ ░██░█████   ░█████░██  ░███████  ░██    ░██  ░███████        ░███     ░███████   ░█████░██     ░████  ░███████  ░██\n");
-        Text.CenterText("                                                               ░██                                                                  ░██\n");
-        Text.CenterText("                                                         ░███████                                                             ░███████\n");
-        
-        Console.WriteLine("\n\n" + line + "\n");
+        Text.CenterText("==========================================\n");
+        Text.CenterText("VELKOMMEN TIL\n");
+        Text.CenterText("Landsbyens vogter\n");
+        Text.CenterText("==========================================\n\n\n");
         Console.ForegroundColor = ConsoleColor.White;
         Text.CenterText("   \\_/      .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'    .:'\n");
         Text.CenterText("-=(_)=-  /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||   /\\||\n");
